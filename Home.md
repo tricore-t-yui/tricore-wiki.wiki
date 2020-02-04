@@ -10,8 +10,8 @@
 - 月末定例 (未作成)
 
 # Unityツール説明
-- [TextMeshProに文字追加](#TextMeshProに文字追加)
-- [モックに入れているアセットの説明](#モックに入れているアセットの説明)
+- [TextMeshProに文字追加](https://github.com/tricore-t-yui/tricore-wiki/wiki/TextMeshPro%E3%81%AB%E6%96%87%E5%AD%97%E8%BF%BD%E5%8A%A0)
+- [モックに入れているアセットの説明](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E3%83%A2%E3%83%83%E3%82%AF%E3%81%AB%E5%85%A5%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E3%81%AE%E8%AA%AC%E6%98%8E)
 
 # ツール説明
 ## Excel
