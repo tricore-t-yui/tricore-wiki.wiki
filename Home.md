@@ -1,6 +1,8 @@
 # wikiの書き方
 - wikiもreadme.mdも、マークダウン記法で記入できます
 - [くわしくはここ](https://qiita.com/tbpgr/items/989c6badefff69377da7)
+# ゲーム中のルールや操作方法
+- TextMeshProに文字追加
 # ツール説明
 ## Excel
 - 仕様書
