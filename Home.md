@@ -3,7 +3,8 @@
 - [くわしくはここ](https://qiita.com/tbpgr/items/989c6badefff69377da7)
 
 # 開発ルール
-- Githubでのプルリクエストやブランチ分けのルール (未作成)
+- [コーディングルール](https://github.com/vm-t-yui/btman-int1/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB)
+- [Githubでのプルリクエストやブランチ分けのルール(仮)](https://github.com/vm-t-yui/btman-int1/wiki/PR%E3%83%AB%E3%83%BC%E3%83%AB)
 - Redmine運用ルール (未作成)
 - slackとjinjerの連携 (未作成)
 - 週定例 (未作成)
