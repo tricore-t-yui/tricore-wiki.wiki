@@ -43,3 +43,7 @@
 
 - 大丈夫です！とかのコメントを書くのではなく github の Approve 機能を使ってください
 - PR の File changed から行えます
+
+# その他メモ
+- ブランチ削除はgithub上で可能([参考](https://hacknote.jp/archives/27338/))
+  - このままではみんなのローカルから削除されないのでpruneコマンドを打つ([参考](https://qiita.com/nantekkotai/items/0ca7c9e850eff65aaf66))
