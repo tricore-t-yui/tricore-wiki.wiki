@@ -5,6 +5,7 @@
 # 開発ルール
 - [コーディングルール](https://github.com/vm-t-yui/btman-int1/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB)
 - [Githubでのプルリクエストとブランチ分けのルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/Github%E3%81%A7%E3%81%AE%E3%83%97%E3%83%AB%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%81%A8%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E5%88%86%E3%81%91%E3%83%AB%E3%83%BC%E3%83%AB)
+- [シーン作成ルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E3%82%B7%E3%83%BC%E3%83%B3%E4%BD%9C%E6%88%90%E3%83%AB%E3%83%BC%E3%83%AB)
 - Redmine運用ルール (未作成)
 - slackとjinjerの連携 (未作成)
 - 週定例 (未作成)
