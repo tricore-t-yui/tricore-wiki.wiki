@@ -1,11 +1,5 @@
-# 作業手順
-1.  masterから今からする作業用のブランチをつくる(タイトル画面仕様　例：CreateTitleUiSpec)
-2.  該当の作業を行う
-3.  masterにマージしたいタイミングでプルリクエスト(PR)を投げる
-4.  (プログラマ以外)GitHub上で「Merge pull request」ボタン押してマージ
-5.  (プログラマ)レビューリクエスト投げて、レビューが終わったら由比にマージしてもらう
-6.  マージが終わったらmasterに移動して、ローカルのブランチ削除
-  - SourceTree上で「右クリック→(ブランチ名)を削除」でできます
+# 作業フロー
+[ここをみて](https://github.com/tricore-t-yui/tricore-wiki/wiki/Git-SourceTree%E3%81%AE%E4%BD%9C%E6%A5%AD%E3%83%95%E3%83%AD%E3%83%BC)
 
 # ルール
 - 1作業1ブランチ、1プルリク、マージはGitHubのプルリク上で（コンフリクトしたらプログラマーまかせ)
