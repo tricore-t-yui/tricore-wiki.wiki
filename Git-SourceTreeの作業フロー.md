@@ -13,7 +13,7 @@
 
 <a id="anchor1"></a>
 ## 1.作業ブランチを作る
-[![作業ブランチを作る](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/github/branchMove.png)](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/github/branchMove.png)
+![作業ブランチを作る](/picture/github/branchMove.png)
 ### ブランチ？
 (https://backlog.com/ja/git-tutorial/stepup/01/)
 ### 作業開始時にmasterに移動する
