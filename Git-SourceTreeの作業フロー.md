@@ -13,11 +13,13 @@
 
 <a id="anchor1"></a>
 ## 1.作業ブランチを作る
-![作業ブランチを作る](/picture/github/branchMove.png)
 ### ブランチ？
 (https://backlog.com/ja/git-tutorial/stepup/01/)
 ### 作業開始時にmasterに移動する
+![ブランチ移動](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/github/branchMove.png)
+<a id="anchor1a"></a>
 ### masterから作業用ブランチを作る
+![作業ブランチを作る](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/github/createBranch.png)
 - 基本的に作業者は`作業内容を英語`で名前を付けてください
   - 2バイト文字問題のバグが起こる
   - 英語でググる時間がもったいなければローマ字でも可
@@ -37,30 +39,55 @@
     - 基本は自己判断で問題なし
 ### やりかた
 #### コミットしたいものをインデックスに追加
+![コミットしたいものをインデックスに追加](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/github/addIndex.png)
 #### コメントいれてコミット&プッシュ
+![コミット&プッシュ](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/github/commit.png)
 - 人が見て何をしたか分かるコメントを
 ### それぞれのアイコンの意味
+![アイコンの意味](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/github/fileChangeIcon.png)
+- 「元々あったファイルを削除しました」という情報もコミットする必要があるのに注意
 ### 変更してしまったもの、いじった覚えのないものを元に戻したいとき
+![破棄](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/github/revert.png)
 - 消えてしまったものも元に戻せる
 - 管理外のファイルは消すだけ
+- 「削除」と「破棄」は別物！
+  - すでに管理されているファイルを削除する場合、「削除したという情報」をコミットしなければならない
 
 <a id="anchor3"></a>
 ## 3.人に見てほしいタイミングでプルリク
-- GitHub上で「Merge pull request」ボタン押してマージ
+### リモートを見る
+<a id="anchor3a"></a>
+![リモート](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/github/remote.png)
+### GitHub上で「Compare & pull request」ボタン押してプルリク作成
+![プルリクボタン](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/github/createPR1.png)
+![プルリク作成](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/github/createPR2.png)
+- あとはプログラマーのマージを待つ
+- すぐにマージされなかったら直接「マージせいや！」と言ってください
 
 <a id="anchor4"></a>
 ## 4.masterに移動して、マージ確認
 ### masterに移動
-- ローカルのmasterをダブルクリック
-
+- [ローカルのmasterをダブルクリック](#anchor1a)
 ### プル
+![プル](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/github/pull.png)
 
 ### ローカルのブランチ削除
+- [masterに移動](#anchor1a)
 - SourceTree上で「右クリック→(ブランチ名)を削除」
+![削除](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/github/delBranch.png)
   
   
 <a id="anchor100"></a>
 ## 機能追加(バグ修正)しましたbyプログラマー
+### まず現状をコミット&プッシュ
+[コミット&プッシュ](#anchor2)
+### masterに移動
+[masterをダブルクリック](#anchor1a)
+### 作業ブランチに戻る
+[作業ブランチをダブルクリック](#anchor4)
+### masterをマージ
+- 右クリックしてマージ
+![マージ](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/github/merge.png)
 
 <a id="anchor101"></a>
 ## マージしたらなんかエラーでた
@@ -73,8 +100,7 @@
 <a id="anchor102"></a>
 ## プッシュしようとしたら怒られた
 ### GitHubにログインしていない
-<a id="anchor102a"></a>
-- リモートボタンを押して、Githubのページを見てログインしなおしてください
+- [リモートボタンを押して](#anchor3a)、Githubのページを見てログインしなおしてください
 - これ以外が原因だったらプログラマーに相談
 
 ### ファイルがでかすぎる
@@ -84,7 +110,7 @@
 
 <a id="anchor103"></a>
 ## プルリクボタン出ない
-- [ログインしなおしてください](#anchor102a)
+- [ログインしなおしてください](#anchor3a)
 
 <a id="ancho104"></a>
 ## 間違えてmasterで作業しちゃった
