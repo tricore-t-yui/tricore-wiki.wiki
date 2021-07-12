@@ -1,3 +1,5 @@
+UnityのAsset Bundleについて参考になりそうなサイト
+
 https://qiita.com/k7a/items/df6dd8ea66cbc5a1e21d
 
 https://qiita.com/k7a/items/d27640ac0276214fc850
