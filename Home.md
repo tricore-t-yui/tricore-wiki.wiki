@@ -3,13 +3,12 @@
 - [くわしくはここ](https://qiita.com/tbpgr/items/989c6badefff69377da7)
 
 # 開発ルール
-- [コーディングルール](https://github.com/vm-t-yui/btman-int1/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB)
+- [C#コーディングルール](https://github.com/vm-t-yui/btman-int1/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB)
 - [Githubでのプルリクエストとブランチ分けのルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/Github%E3%81%A7%E3%81%AE%E3%83%97%E3%83%AB%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%81%A8%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E5%88%86%E3%81%91%E3%83%AB%E3%83%BC%E3%83%AB)
-- [シーン作成ルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E3%82%B7%E3%83%BC%E3%83%B3%E4%BD%9C%E6%88%90%E3%83%AB%E3%83%BC%E3%83%AB)
+- [(夕鬼)シーン作成ルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E3%82%B7%E3%83%BC%E3%83%B3%E4%BD%9C%E6%88%90%E3%83%AB%E3%83%BC%E3%83%AB)
 - [フォルダ分けルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E5%88%86%E3%81%91%E3%83%AB%E3%83%BC%E3%83%AB)
   - [Unityフォルダ分けルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/UnityProject%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E5%88%86%E3%81%91%E3%83%AB%E3%83%BC%E3%83%AB)
 - Redmine運用ルール (未作成)
-- slackとjinjerの連携 (未作成)
 - 週定例 (未作成)
 - 月末定例 (未作成)
 
@@ -39,19 +38,18 @@
 - ゲーム用リポジトリとwiki用リポジトリを分ける
   - プロジェクト一個かつ最初の運用なので、のちにそのまま全体ルールとなる可能性が高いため
   - [Wiki用リポジトリはここ](https://github.com/tricore-t-yui/tricore-wiki/wiki)
-  - [ゲーム用リポジトリはここ](https://github.com/tricore-t-yui/yuoni)
+  - [夕鬼用リポジトリはここ](https://github.com/tricore-t-yui/yuoni)
 - 全職種git使います
 - 仕様書はゲーム用リポジトリdocフォルダ、ゲームプロジェクトはclientフォルダに格納
-  - mayaファイルやpsdファイルはデザイナー用外付けHDDにバックアップします
+  - mayaファイルやpsdファイルはデザイナー共用外付けHDDにバックアップします
    - firestorageの利用も検討
 
 ## Redmine
-- モック終了後から運用開始します
-  - 一月の由比合流後に運用ルールも決めます
-  - タスク粒度は運用しながら確定していく流れになりそう
+- タスク粒度は運用しながら確定していく
   - モック版で練習がてら使うのはいいですが、プロジェクトを分けたうえで、時間をかけない（締め設定しないとか
-  - 練習版は一応横田に管理者権限与えてます
-- [Redmineのアドレスはここ](http://35.212.133.229/)
+- **Googleの仮想サーバーを使っていてお金がかかるので、画像や動画等で極端に大きいファイルはアップロードしない**
+  - Redmine上でのWikiは原則禁止。GithubWikiを使う
+- [YuoniRedmineのアドレスはここ](http://35.212.133.229/)
    - tricore-苗字頭文字-名前（例：tricore-t-yui）、デフォルトパスTricore01で入れます
 
 ## TricoreSlackApp (フリーザ様)
@@ -60,9 +58,6 @@
 
 ## SourceTree
 - プログラマーはFork等別のツールを使ってもよい
-
-## UnityHub+Unity
-- 一月開始時点での最新を使います(多分Unity 2019.2.16)
 
 # 検証系
 [UE4検証](https://github.com/tricore-t-yui/tricore-wiki/wiki/UE4%E6%A4%9C%E8%A8%BC)
