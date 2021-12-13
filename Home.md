@@ -3,11 +3,11 @@
 - [くわしくはここ](https://qiita.com/tbpgr/items/989c6badefff69377da7)
 
 # プロジェクト別ページ
+[夕鬼](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E5%A4%95%E9%AC%BCWiki)
 
-# 開発ルール
+# 共通開発ルール
 - [C#コーディングルール](https://github.com/vm-t-yui/btman-int1/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB)
 - [Githubでのプルリクエストとブランチ分けのルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/Github%E3%81%A7%E3%81%AE%E3%83%97%E3%83%AB%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%81%A8%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E5%88%86%E3%81%91%E3%83%AB%E3%83%BC%E3%83%AB)
-- [(夕鬼)シーン作成ルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E3%82%B7%E3%83%BC%E3%83%B3%E4%BD%9C%E6%88%90%E3%83%AB%E3%83%BC%E3%83%AB)
 - [フォルダ分けルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E5%88%86%E3%81%91%E3%83%AB%E3%83%BC%E3%83%AB)
   - [Unityフォルダ分けルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/UnityProject%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E5%88%86%E3%81%91%E3%83%AB%E3%83%BC%E3%83%AB)
 - Redmine運用ルール (未作成)
