@@ -1,6 +1,7 @@
 - MissingScript
 - MissingMaterial
 - ボリュームフォグ
+- 画面の暗さ
 - リアルタイムライトの差異
 - ライトマップの違い
 - LUT
