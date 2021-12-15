@@ -51,5 +51,4 @@
 - Subtractiveでベイクをし直す必要がある
 - LightingWindowとBakeryWindow両方で設定が必要。LightingWindowで設定を変えてからベイク
 - ここまでに説明した極小ライトマップやCastShadow設定のオフを行ってからベイクを行う
-![](https://yuoni.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/.png)
-![](https://yuoni.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/.png)
+![bake](https://yuoni.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/bake.png)
