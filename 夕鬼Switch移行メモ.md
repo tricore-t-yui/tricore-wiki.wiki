@@ -1,7 +1,3 @@
-## UnityAddon
-- [インストールしてSwitchPlatformしないと動かない](https://drive.google.com/file/d/1kPSqmao3x7hp4Ks9oGSbjvcQz1qAb7In/view?usp=sharing)
-![インストール方法](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/unityaddon.png)
-
 ## MissingScript
 - 画像のwindowを出して、クリックした先に無効なスクリプトがついているので右クリック→RemoveComponentで消す
 ![MissingScript](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/missingscript.png)
