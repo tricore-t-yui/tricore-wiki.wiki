@@ -29,6 +29,8 @@
 - テクスチャを用いたカラーグレーディングにやり方を変える
   - [参考](https://qiita.com/asus4/items/673bed086408781783db)
   - Unityは256*16
+  - テクスチャの設定がsRGBだと反映されないので、Unityで画像のチェックボックスをオフにする必要がある
+![lut](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/nonsrgb.png)
 - Beautify用に使っていたプロファイルに統一される
 - 現在テスト用にテクスチャverじゃないものを使っているが、画像のように差し替えを行う
 ![lut](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/lut.png)
@@ -53,6 +55,10 @@
 - 動的影を生成するための間仕切りオブジェクトは非表示にする必要がある
 ![staticcastoff](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/staticcastoff.png)
 ![こういうこともある](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/oldCastShadow.png)
+## ライト追加設定
+- BakeryLightがBake設定でもリアルタイムライトを発する仕組みになっていたので、ベイク設定のライトはリアルタイムライトを実行中のみ消す
+- VolumetricLightBeamが後半お目目パーティクルに悪さをするため、後半時に消す
+  - 以上を行うために、参照の追加が必要。自動で設定するために「Tools->1.自動設定->開いているシーンすべてのライト追加設定を自動設定」を行う必要がある
 ## Bake
 - Subtractiveでベイクをし直す必要がある
 - LightingWindowとBakeryWindow両方で設定が必要。LightingWindowで設定を変えてからベイク
