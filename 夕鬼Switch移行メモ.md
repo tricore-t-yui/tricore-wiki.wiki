@@ -1,5 +1,6 @@
 ## MissingScript
-- 画像のwindowを出して、クリックした先に無効なスクリプトがついているので右クリック→RemoveComponentで消す
+- Tools->1.自動設定->開いているシーンのMissingなスクリプトを自動削除 で全部自動削除する
+- 画像のwindowを出して、無効なスクリプトが残っているか確認。（手動で削除もできる）
 ![MissingScript](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/missingscript.png)
 ## MissingMaterial
 ### 自動修正
