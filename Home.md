@@ -53,6 +53,8 @@
   - Redmine上でのWikiは原則禁止。GithubWikiを使う
 - [YuoniRedmineのアドレスはここ](http://35.212.133.229/)
    - tricore-苗字頭文字-名前（例：tricore-t-yui）、デフォルトパスTricore01で入れます
+- [TricoreのRedmine](https://tricore.ddns.net/)
+   - 事務所のRasberryPiを使って立ててます
 
 ## TricoreSlackApp (フリーザ様)
 - Webサービスやアドレスが多岐にわたるので、フル活用したい
