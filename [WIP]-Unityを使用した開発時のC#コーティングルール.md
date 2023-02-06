@@ -1,6 +1,6 @@
 # 命名規則
 - 基本的にはUpperCamelCase(=PascalCase), camelCaseを使用する  
-　※DEFINE_MACROのみUPPER_SNAKE_CASEを使用する
+※DEFINE_MACROのみUPPER_SNAKE_CASEを使用する
 - snake_caseや m_ 、 m 、 _ のようなプリフィックスは使わない
 - 定義のないものに関しては.NETの[命名ガイドライン](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines)を基準とする
 
@@ -26,8 +26,16 @@
 ### UPPER_SNAKE_CASEに該当するもの
 - DEFINE_MACRO
 
+### 定数
+- UpperCamelCase
+- 基本的にはstatic readonlyで定義する
+- constを使用すべき場面は定数の値が将来的に変わる可能性が限りなく0に近い場合(例:Pi = 3.14)  
+外部のDLLから参照されることがなく、パフォーマンスのチューニングが必要な場合
+
 ### 省略表記に関いて
 - 省略表記は基本使用しない
   ※例外としてスコープが数行で用途が明確な変数の場合のみ省略可能(例: t = transform)
 - 広く使われている省略は使用可能(例: id = identifier, i = iterator)
 
+# コーディングスタイル
+- 
