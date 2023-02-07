@@ -1,6 +1,6 @@
 # 管理画面のメニューについて
 
-<img src="Contents/admin_sidemenu.PNG" width="400">
+<img src="Contents/CCD/admin_sidemenu.PNG" width="400">
 
 |  名前  |  説明  |
 | ---- | ---- |
