@@ -1,6 +1,6 @@
 # 管理画面から
 
-<img src="Contents/CCD/upload_admin.PNG" width="500">
+<img src="Contents/UGS/upload_admin.PNG" width="500">
 
 # コマンドラインから
 
