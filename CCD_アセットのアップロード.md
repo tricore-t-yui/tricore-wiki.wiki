@@ -37,7 +37,7 @@ entries sync <アセットのパス>
 というような流れになるとのこと。  
 一部省略していますが、対応する場合は、恐らく以下のようなリクエスト用の関数を作って投げることになるかと思います。
 ```cs
-public async Task<HttpResponseMessage> HttpRequest(string api, uint playerUid, object postData = null)
+public async Task<HttpResponseMessage> HttpRequest(string api, object postData = null)
 {
     HttpContent content = null;
     if (postData != null)
