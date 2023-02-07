@@ -6,7 +6,7 @@ Unity Gaming Serviceと呼ばれるUnity公式のクラウドサービスにつ�
 - [Unityゲーミングサービスのダッシュボード](https://dashboard.unity3d.com/)
 
 それぞれのサービスについては以下を参照
-- Cloud Content Delivery (CCD)
+- [[Cloud Content Delivery (CCD)|Cloud Content Delivery]]
 
 # 各種項目について
 
