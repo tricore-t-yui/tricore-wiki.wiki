@@ -20,7 +20,8 @@
 - [Unityエディタ拡張説明](https://github.com/tricore-t-yui/tricore-wiki/wiki/Unity%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E6%8B%A1%E5%BC%B5)
 - [Odin機能まとめ(プログラマ向け)](https://github.com/tricore-t-yui/tricore-wiki/wiki/Odin%E6%A9%9F%E8%83%BD%E3%81%BE%E3%81%A8%E3%82%81#%E6%89%8B%E8%BB%BD%E3%81%AB%E3%83%9C%E3%82%BF%E3%83%B3%E3%82%92%E5%AE%9F%E8%A3%85%E3%81%99%E3%82%8B)
 - [Asset Bundle](https://github.com/tricore-t-yui/tricore-wiki/wiki/Asset-Bundle)
-- [[Cloud Content Delivery|CCD_Home]]
+- [[Unity Gaming Service|Unity Gaming Service]]
+   - [[Cloud Content Delivery|Cloud Content Delivery]]
 
 # ツール説明
 ## Excel
