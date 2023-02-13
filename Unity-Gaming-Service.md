@@ -41,7 +41,7 @@ UGSは上記の図のように、プロジェクトごとにEnvironment（環境
 <img src="Contents/UGS/environment_role.PNG" width="350"> <img src="Contents/UGS/unityid_role.PNG" width="400">
 
 「Environment Role Editor」はUnityID側のロール設定がそのまま適用されます。  
-それぞれの権限についての詳細は「プロジェクトメンバーの管理」を参照
+それぞれの権限についての詳細は「[プロジェクトメンバーの管理](https://github.com/tricore-t-yui/tricore-wiki/wiki/Unity-Gaming-Service#%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%AE%E7%AE%A1%E7%90%86)」を参照
 
 TODO：その他の設定については未確認
 
