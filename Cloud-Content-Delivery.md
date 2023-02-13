@@ -74,7 +74,8 @@ QA検証用や本番用のバケットはこの設定にしておき、開発用
 バケットごとのアクセス権限を詳細に設定できるようだが、詳細は不明。  
 TODO : のちほど調べてまとめる。
 
-----
+## Choose which Environments to create in
+
 <img src="Contents/UGS/backet_create2.PNG" width="600">
 
 現在選択中のEnvironment（環境）に加えて、複数の環境に同一のバケットを一度に作ることができる。  
