@@ -30,6 +30,8 @@ entries sync <アセットのパス>
 
 # APIから
 
+https://content-api.cloud.unity3d.com/doc/
+
 少し複雑なので、詳細についてはひとまず割愛（TODO : APIでの対応が必要そうならまとめる）
 
 簡単にまとめると
