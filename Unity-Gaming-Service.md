@@ -21,8 +21,8 @@ UGSは上記の図のように、プロジェクトごとにEnvironment（環境
 |  名前  |  説明  |
 | ---- | ---- |
 | General  |  プロジェクト名やアイコンなどの基本設定が行えます。</br>プロジェクトのIDもここから確認できます。  |
-|  Environment  |  プロジェクトに属するEnvironment（環境）の設定が行えます。（後述）  |
-|  Project Members  |  プロジェクトのメンバーの設定が行えます。（後述）  |
+|  Environment  |  プロジェクトに属するEnvironment（環境）の設定が行えます。（[Environment（環境）の管理](https://github.com/tricore-t-yui/tricore-wiki/wiki/Unity-Gaming-Service#environment%E7%92%B0%E5%A2%83%E3%81%AE%E7%AE%A1%E7%90%86)）  |
+|  Project Members  |  プロジェクトのメンバーの設定が行えます。（[プロジェクトメンバーの管理](https://github.com/tricore-t-yui/tricore-wiki/wiki/Unity-Gaming-Service#%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%AE%E7%AE%A1%E7%90%86)）  |
 
 ## Environment（環境）の管理
 
