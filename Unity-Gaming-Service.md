@@ -49,12 +49,16 @@ TODO：その他の設定については未確認
 
 ### Add people or groups to this project
 
+プロジェクトへメンバーを追加できます。
+
 <img src="Contents/UGS/project_member_add.PNG">
 
 - Invite user by email：特定のユーザーをプロジェクトに追加できます。
 - Add Org user or group：組織やグループのメンバーをまとめてプロジェクトに追加できます。
 
 ### Members of this project
+
+プロジェクトメンバーの権限を設定できます。
 
 <img src="Contents/UGS/project_member_access.PNG">
 
