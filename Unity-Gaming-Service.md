@@ -26,6 +26,8 @@ UGSは上記の図のように、プロジェクトごとにEnvironment（環境
 
 ## Environment（環境）の管理
 
+「Add environment」から追加を行えます。
+
 ### Environment details
 
 名前などの基本設定が行えます。  
