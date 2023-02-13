@@ -5,7 +5,7 @@ Unity公式のクラウドサービスのUnity Gaming Service（以下UGS）つ�
 
 - [Unityゲーミングサービスのダッシュボード](https://dashboard.unity3d.com/)
 
-それぞれのサービスについては以下を参照
+UGS内のそれぞれのサービスについては以下を参照
 - [[Cloud Content Delivery (CCD)|Cloud Content Delivery]]
 
 # サービスの構成
