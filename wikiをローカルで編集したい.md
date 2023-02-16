@@ -31,7 +31,7 @@ wikiのサイドメニュー下にリポジトリのリンクが表示されて�
 開いたファイルのタブをクリックし、**Open Preview**でプレビューを横に表示されます。
 複数のwiki（ファイル）を編集している場合、表示しているwikiを切り替えれば、プレビューもそれに合わせて表示されます。
 
-<img src="Contents/wiki_clone/preview2.png" width="">
+<img src="Contents/wiki_clone/preview2.PNG" width="">
 
 # wikiのリポジトリに画像を追加して表示する
 
