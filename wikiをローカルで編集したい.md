@@ -11,7 +11,7 @@ GitHub上では、masterブランチの内容が表示されているので、�
 
 ## wikiをクローンする
 
-<img src="contents/wiki_clone/clone.png" width="">
+<img src="Contents/wiki_clone/clone.png" width="">
 
 wikiのサイドメニュー下にリポジトリのリンクが表示されているので、こちらからクローンできます。
 
@@ -26,12 +26,12 @@ wikiのサイドメニュー下にリポジトリのリンクが表示されて�
 
 # wikiの見た目を横に表示しながら編集したい
 
-<img src="contents/wiki_clone/preview.png" width="">
+<img src="Contents/wiki_clone/preview.png" width="">
 
 開いたファイルのタブをクリックし、**Open Preview**でプレビューを横に表示されます。
 複数のwiki（ファイル）を編集している場合、表示しているwikiを切り替えれば、プレビューもそれに合わせて表示されます。
 
-<img src="contents/wiki_clone/preview2.png" width="">
+<img src="Contents/wiki_clone/preview2.png" width="">
 
 # wikiのリポジトリに画像を追加して表示する
 
