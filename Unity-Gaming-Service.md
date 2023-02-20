@@ -108,7 +108,7 @@ UGSは上記の図のように、プロジェクトごとにEnvironment（環境
 「Edit all resource」は編集や確認、「View all resource」は確認のみが行える、という意味となります。  
 それぞれの権限についての詳細は「[プロジェクトメンバーの管理](https://github.com/tricore-t-yui/tricore-wiki/wiki/Unity-Gaming-Service#%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%AE%E7%AE%A1%E7%90%86)」を参照
 
-<img src="Contents/UGS/environment_role.png" width="">
+<img src="Contents/UGS/environment_role.PNG" width="">
 
 こちらの「Environment role Editor」については、調べてみても詳細は分からなかったため、引き続き調査いたします。
 ひとまず、権限に関わらずチェックを外しておいて問題ないかと思います。  
