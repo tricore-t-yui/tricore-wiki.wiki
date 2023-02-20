@@ -52,7 +52,7 @@ UGSは上記の図のように、プロジェクトごとにEnvironment（環境
 
 ### Add people or groups to this project
 
-<img src="Contents/UGS/project_member_add.png">
+<img src="Contents/UGS/project_member_add.PNG">
 
 プロジェクトへメンバーを追加できます。  
 組織設定側で「Manager」以上のメンバーは自動で追加されるため、「User」となっているメンバーを追加するための設定です。
@@ -65,7 +65,7 @@ UGSは上記の図のように、プロジェクトごとにEnvironment（環境
 追加した「User」メンバーアクセス権限を設定できます。  
 自動で追加されている「Manager」メンバーの権限も設定できます。
 
-<img src="Contents/UGS/project_member_access.png">
+<img src="Contents/UGS/project_member_access.PNG">
 
 - Based on organizational role.
    - UnityID側の組織設定が適用されていることを意味します。
