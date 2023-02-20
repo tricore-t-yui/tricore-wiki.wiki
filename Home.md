@@ -22,6 +22,7 @@
 - [Asset Bundle](https://github.com/tricore-t-yui/tricore-wiki/wiki/Asset-Bundle)
 - [[Unity Gaming Service|Unity Gaming Service]]
    - [[Cloud Content Delivery|Cloud Content Delivery]]
+- [[Addressable Asset System|Addressable Asset System]]
 
 # ツール説明
 ## Excel
