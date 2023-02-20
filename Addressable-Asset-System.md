@@ -47,7 +47,7 @@ Addressables単体であれば、Package Managerの最新バージョンを扱�
 
 # グループを設定する
 
-<img src="Contents/Addressables/addressables_group1.png" width="">
+<img src="Contents/Addressables/addressables_group1.PNG" width="">
 
 バンドル化するアセットのグループの設定を行います。  
 「New」からグループを作成でき、そこにアセットをドラッグ＆ドロップで追加できます。  
