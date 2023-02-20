@@ -109,7 +109,7 @@ TODO : のちほど調べてまとめる。
 - Upload to this bucket using the Command Line Interface (CLI) tool
    - 専用のコマンドラインツールを使用してアップロードします。
 - Upload content using the API
-   - 公式が公開している[SwaggerのAPI](https://content-api.cloud.unity3d.com/doc?_ga=2.22235832.208525310.1676857642-1479095699.1675140826&_gac=1.161138511.1676427395.CjwKCAiA_6yfBhBNEiwAkmXy51RHnHRaw5kmWlKuV7dT4MARsMIq4STeMSC1OcUfVtYt-ZsbNMav-xoCTa0QAvD_BwE)を使用してアップロードします。
+   - 公式が公開している[SwaggerのAPI](https://content-api.cloud.unity3d.com/doc/)を使用してアップロードします。
 
 詳細については、[[こちら|CCD_アセットのアップロード]]のwikiをご確認ください。
 
