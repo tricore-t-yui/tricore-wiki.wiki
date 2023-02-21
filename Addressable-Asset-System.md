@@ -13,7 +13,7 @@ Addressables単体であれば、Package Managerの最新バージョンを扱�
 
 その場合、Addressablesの追加パッケージとして、CCD Managementというパッケージをインポートする必要がございますが、互いに連動するような仕組みになっているため、互いが問題なく動作する最適なバージョンでないと、予期せぬ不具合が発生する恐れがございます。（特にUnityからアセットをアップロードする場合）
 
-こちらで問題なく動作することを確認できたバージョンの組み合わせが以下で、それ以外の組み合わせだと、アップロードの際にエラーが発生いたしました。
+[こちら](https://docs.unity.com/ccd/en/manual/UnityCCDManagementSDK#Installation_with_Addressables)の公式ドキュメントにも記載の下記バージョンの組み合わせで、正しく動作することを確認いたしました。
 
 - **Addressables : ver 1.20.3**
 - **CCD Management : ver 2.1.0**
