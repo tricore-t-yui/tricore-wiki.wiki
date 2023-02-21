@@ -185,12 +185,12 @@ CCDを使っていれば、指定したバケットにアセットがアップ�
 
 ### Use Existing Build
 
-スクリプト内で` Addressables `クラスの各種関数を使用して、アセットのダウンロードを行います。
-
 事前にビルドしたアセットバンドルからロードする。（実際の挙動と同じ）  
 CCDをLoadPathに設定していれば、指定したバケットからダウンロードしてくれる。
 
 ## スクリプトからアセットをダウンロード＆ロードする
+
+スクリプト内で` Addressables `クラスの各種関数を使用して、アセットのダウンロードを行います。
 
 ```
 await Addressables.DownloadDependenciesAsync(string key)
