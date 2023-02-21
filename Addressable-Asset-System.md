@@ -74,23 +74,27 @@ Addressables単体であれば、Package Managerの最新バージョンを扱�
 上記画像の「BuildTarget」にあたる部分のパラメータを新しく追加することが可能です。  
 URLやパスの文字列を動的に切り替えるために使用します。
 
-たとえば、ProjectIDというパラメータを作成し、保存先のパスを
+たとえば、ProjectIDという名のVariableを作成し、保存先のパスを
 ```
 ServerData/AssetBundle/[ProjectID]
 ```
-のように設定したとして、作成したパラメータに「12345」という値を設定した場合は
+のように設定したとして、作成したVariableに「12345」という値を設定した場合は
 ```
 ServerData/AssetBundle/12345
 ```
 と解釈されます。
 
-また、作成したパラメータに
+また、作成したVariableをカッコで囲み
 ```
 [UnityEditor.EditorUserBuildSettings.activeBuildTarget]
 ```
 というように、変数名を指定することができ、変数の中の値に置き換えられます。
 
-さらに、カッコには『 [ ] 』と『 { } 』の２種類を指定できますが、これらは実際に中の値に置き換わるタイミングに違いがあり、前者はアセットのビルドを行うとき、後者はゲーム実行時に置き換わります。
+さらに、カッコには『 [ ] 』と『 { } 』の２種類を指定できますが、これらは実際に中の値に置き換えられるタイミングに違いがあり、前者はアセットのビルドを行うとき、後者はゲーム実行時に置き換わります。
+
+当然、置き換わるタイミングで指定された変数に値が入っていることが保証されている必要があります。
+
+[参考](https://docs.unity3d.com/Packages/com.unity.addressables@1.6/manual/AddressableAssetsProfiles.html)
  
 ## Build and Load Path Variables
 
@@ -163,7 +167,30 @@ CCDを使っていれば、指定したバケットにアセットがアップ�
 
 # アセットをダウンロードする
 
+## プレイモードの設定
+
+<img src="Contents/Addressables/addressables_download.png" width="">
+
+ゲーム実行前に、こちらの設定から、アセットをどのようにロードするかの設定を変えられます。
+
+### Use Asset Datebase
+
+アセットバンドルの仕組みを使わずに、AssetDatabaseから直接アセットをロードする
+
+### Simulate Groups
+
+こちらも、「Use Asset Datebase」と同様にAssetDatabaseから直接アセットをロードするが、アセットの依存関係を解析してくれるので、あたかも作成したアセットバンドルから読み込んでいるかのように振舞ってくれる。
+
+（少しだけアセットバンドルに近い挙動でシミュレートしてくれる）
+
+### Use Existing Build
+
 スクリプト内で` Addressables `クラスの各種関数を使用して、アセットのダウンロードを行います。
+
+事前にビルドしたアセットバンドルからロードする。（実際の挙動と同じ）  
+CCDをLoadPathに設定していれば、指定したバケットからダウンロードしてくれる。
+
+## スクリプトからアセットをダウンロード＆ロードする
 
 ```
 await Addressables.DownloadDependenciesAsync(string key)
