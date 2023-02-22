@@ -220,7 +220,7 @@ await loadTask.Task;
 var instantiaTask = assetReference.InstantiateAsync();
 await instantiaTask.Task;
 ```
-<img src="Contents/Addressables/addressables_load.png" width="">
+<img src="Contents/Addressables/addressables_load2.png" width="">
 
 このように、インスペクタから指定することができる。
 
