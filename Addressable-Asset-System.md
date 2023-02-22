@@ -165,59 +165,98 @@ CCDを使っていれば「Build & Release」を選択します。
 
 CCDを使っていれば、指定したバケットにアセットがアップロードされていれば成功です。
 
-# アセットをダウンロードする
-
-## プレイモードの設定
+# ゲーム開始時のプレイモード設定
 
 <img src="Contents/Addressables/addressables_download.png" width="">
 
 ゲーム実行前に、こちらの設定から、アセットをどのようにロードするかの設定を変えられます。
 
-### Use Asset Datebase
+## Use Asset Datebase
 
 アセットバンドルの仕組みを使わずに、AssetDatabaseから直接アセットをロードする
 
-### Simulate Groups
+## Simulate Groups
 
 こちらも、「Use Asset Datebase」と同様にAssetDatabaseから直接アセットをロードするが、アセットの依存関係を解析してくれるので、あたかも作成したアセットバンドルから読み込んでいるかのように振舞ってくれる。
 
 （少しだけアセットバンドルに近い挙動でシミュレートしてくれる）
 
-### Use Existing Build
+## Use Existing Build
 
 事前にビルドしたアセットバンドルからロードする。（実際の挙動と同じ）  
 CCDをLoadPathに設定していれば、指定したバケットからダウンロードしてくれる。
 
-## スクリプトからアセットをダウンロード＆ロードする
+# スクリプトからアセットをロードする
 
 スクリプト内で` Addressables `クラスの各種関数を使用して、アセットのダウンロードを行います。
 
-```
-await Addressables.DownloadDependenciesAsync(string key)
-```
-`key`にアセットのラベルを指定することで、一括ダウンロードできます。
+## 単体のアセットをロードする
 
 ```
-var locations = await Addressables.LoadResourceLocationsAsync(string key)
-```
-`key`にアセットのラベルを指定することで、IResourceLocationと呼ばれるアセットに関する情報を取得できます。
+// アセットのアドレスを指定して、ロードする
+var characterLoadTask = Addressables.LoadAssetAsync<GameObject>("Assets/AddressablesAssets/Characters/Prefabs/Character1.prefab");
 
+// Task型を受け取って、非同期待ちも可能
+await characterLoadTask.Task;
+
+// あとは、通常のInstantiateで生成する
+Instantiate(characterLoadTask.Result);
 ```
-var assetObject = await Addressables.LoadAssetAsync<TObject>(IResourceLocation location);
-```
-取得したアセットの情報を渡すことで、アセットをロードできます。  
-TObjectにはアセットの型（例：GaemObject）を指定します。
+<img src="Contents/Addressables/addressables_load.png" width="">
+
+「アドレス」とは、インスペクタ上部のこの部分のことです。
+
+## 単体のアセットをロードする（インスペクタ指定）
 
 ```
 [SerializeField]
 private AssetReference assetReference = default;
 
 // ロードする
-await assetReference.LoadAssetAsync<GameObject>();
+var loadTask = assetReference.LoadAssetAsync<GameObject>();
+await loadTask.Task;
+
+// 生成も可能
+var instantiaTask = assetReference.InstantiateAsync();
+await instantiaTask.Task;
 ```
-`AssetReference`を使用することで、アセットをインスペクタから設定できます。
+<img src="Contents/Addressables/addressables_load.png" width="">
+
+このように、インスペクタから指定することができる。
+
+## 複数のアセットを一括でロードする
 
 ```
-var size = await Addressables.GetDownloadSizeAsync(string key);
+// 引数にラベルを指定して、該当するアセットのIResourceLocationと呼ばれるアセットの情報をロードする
+var locationLoadTask = Addressables.LoadResourceLocationsAsync("PlayOnDownloadAssets");
+await locationLoadTask.Task;
+
+// ロードしたアセットの情報を使用して、生成が可能
+// NOTE:配列内のGameObject型のアセットをひとつ生成してみる
+var instantiateTask = Addressables.InstantiateAsync(locationLoadTask.Result.First(x => x.ResourceType == typeof(GameObject)));
+await instantiateTask.Task;
 ```
-`key`にアセットのラベルを指定することで、一括ダウンロードのサイズを取得できます。
+
+## 複数のアセットを事前にダウンロードする
+
+```
+// 引数にラベルを指定して、該当するアセットを一括でダウンロードする
+var downloadTask = Addressables.DownloadDependenciesAsync("PlayOnDownloadAssets");
+await downloadTask.Task;
+```
+
+<img src="Contents/Addressables/addressables_load3.png" width="">
+
+ダウンロードしたアセットは、下記のパスに保存されています。
+
+**AppData/LocalLow/Unity/カンパニー名_プロジェクト名**  
+例：AppData/LocalLow/Unity/DefaultCompany_UnityCCDTest
+
+## ダウンロードのサイズを取得する
+
+```
+// 引数にラベルを指定して、該当するアセットのダウンロードサイズを取得する
+var getTask = Addressables.GetDownloadSizeAsync("PlayOnDownloadAssets");
+await getTask.Task;
+```
+
