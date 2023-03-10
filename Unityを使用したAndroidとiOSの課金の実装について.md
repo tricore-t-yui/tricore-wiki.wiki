@@ -8,7 +8,7 @@ Unityを使用したAndroidとiOSの月額課金の実装についてまとめ�
 https://github.com/tricore-as03/SubscriptionTest
 
 ※Unityバージョン：2021 3.9f1  
-※リポジトリはPublicで作成しておりますが、当然ロリポップ案件の情報については伏せてます。
+※リポジトリはPublicで作成しておりますが、当然案件に関するコメント等は記載しておりません。
 
 ### 参考
 
@@ -57,15 +57,16 @@ File、Edit等の左上のメニューから **「Services/In-App Purchasing/IAP
 ## 商品とその価格を設定
 
 - Payouts：購入時に得られる商品を設定。**「Add Payout」** から複数設定可能。
-   - Type：商品のカテゴリーを設定。（[こちら](https://docs.unity.cn/Packages/com.unity.purchasing@4.3//api/UnityEngine.Purchasing.ProductCatalogPayout.ProductCatalogPayoutType.html)を参考）
+   - Type：商品のカテゴリーを設定。（[こちら](https://docs.unity.cn/Packages/com.unity.purchasing@4.3//api/UnityEngine.Purchasing.ProductCatalogPayout.ProductCatalogPayoutType.html)を参考）  
+   ※TODO：カテゴリー分けについて調査が足りていない気がするので、改めて調べて記載する。
       - Currency：恐らくゲーム内通貨。
       - Item：通貨以外のアイテム。
       - Resource：何かを得るために必要な「素材」にあたるアイテムは恐らくこれ。
       - Other：上記以外のもの。
    - SubType：商品のカテゴリーをさらに細かく設定できる。  
-   例：ソシャゲの「通貨」というカテゴリーの「銀貨」と「金貨」のような感じ。
+   例：ソシャゲの「通貨」というカテゴリー内で「銀貨」と「金貨」のように、さらに分けたい場合など。
    - Quantity：購入時に受け取れる商品の個数を設定。
-   - Data：任意の文字列を自由に設定できる。スクリプトで参照できるので必要に応じて設定。
+   - Data：任意の文字列を自由に設定できる。スクリプトから参照できるので必要に応じて設定。
 
 ## ストア関連の設定
 
@@ -101,4 +102,4 @@ File、Edit等の左上のメニューから **「Services/In-App Purchasing/IAP
 - App Storeでは購入状態を復元する「復元ボタン」の設置が必須で、逆にGoogle Playストアでは不要。
    - Google Playストアの場合は、アプリ起動時に自動で復元処理が行われる。
 - 「復元ボタン」と「購入ボタン」と同じ画面に配置する必要がある。
-- 「復元ボタン」を押すと、購入完了時にも呼ばれるIAPButton.OnPurchaseCompleteが購入済み商品の数だけ呼ばれるらしく、その関数内にゲーム固有の処理を実装している場合は、当然その処理が連続で発生することになるので、それらを考慮して実装する。
+- 「復元ボタン」を押すと、購入成功時にも呼ばれる、購入ボタンのIAPButton.OnPurchaseCompleteが購入済み商品の数だけ呼ばれるらしく、その関数内にゲーム固有の処理を実装している場合は、当然その処理が連続で発生することになる。
