@@ -1,7 +1,7 @@
 # 概要
 
-Unityを使用したAndroidとiOSの月額課金の実装についてまとめます。     
-それぞれのプラットフォームのネイティブは使用せず、Unityの仕組みを利用する。
+Unityを使用したAndroidとiOSの課金処理についてまとめます。  
+それぞれのプラットフォームのネイティブは使用せず、Unityの **「In-App Purchasing (IAP)」** という仕組みを利用します。
 
 ### 調査用のテストプロジェクト
 
@@ -87,14 +87,14 @@ File、Edit等の左上のメニューから **「Services/In-App Purchasing/IAP
 - Apple Configuration：Apple Storeに関する設定。
    - Price Tier：ストア側で定められている価格帯を設定する。  
    ※日本円の価格表記とTierは[こちら](https://k-tai.watch.impress.co.jp/docs/column/value/1465359.html)で確認できる。
-   - Screenshot path：App Storeでは、アプリの課金画面のスクリーンショットを設定する必要がある。  
+   - Screenshot path：App Storeでは、アプリの課金確認画面のスクリーンショットを設定する必要がある。  
 
 ## その他の設定
 - Automatically initialize UnityPurchasing（以下AIU）：課金処理の初期化を自動で行ってくれる（Unity推奨）
    - UnityPurchasing.Initializeを自動で呼び出してくれる。
 - Automatically initialize Unity Gaming Service：UGSの初期化を自動で行ってくれる
    - ただし、このオプションを使用するには、上記AIUもオンにする必要があるため「UnityPurchasing.Initialize」を手動で呼ぶ場合は、こちらも手動で呼ぶ必要がある。
-- Catalog Export：
+- Catalog Export：AppStore向けにここで設定したカタログ情報をエクスポートできる。
 - Apple SKU：
 - Apple Team ID：
 
