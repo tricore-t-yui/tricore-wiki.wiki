@@ -41,7 +41,7 @@ File、Edit等の左上のメニューから **「Services/In-App Purchasing/IAP
 アプリ内に表示する課金種別ごとに追加して、それぞれ設定する。  
 設定項目については以下の通り。
 
-### 基本設定
+## 基本設定
 
 - ID：その課金を識別する固有ID（Product ID）を任意の文字列で設定。
    - 文字列には「小文字」「数字」「アンダーバー」「ピリオド」のみ使用可能。
@@ -52,9 +52,9 @@ File、Edit等の左上のメニューから **「Services/In-App Purchasing/IAP
 - Locale：課金を利用できる地域を設定。
 - Title：課金のタイトルを設定。
 - Description：課金についての説明を設定。
-- Translations：対象の地域を追加できる。タイトルと説明を同様に設定。
+- Translations：地域ごとにタイトルと説明の翻訳を追加できる。
 
-### 商品とその価格を設定
+## 商品とその価格を設定
 
 - Payouts：購入時に得られる商品を設定。**「Add Payout」** から複数設定可能。
    - Type：商品のカテゴリーを設定。（[こちら](https://docs.unity.cn/Packages/com.unity.purchasing@4.3//api/UnityEngine.Purchasing.ProductCatalogPayout.ProductCatalogPayoutType.html)を参考）
@@ -67,12 +67,12 @@ File、Edit等の左上のメニューから **「Services/In-App Purchasing/IAP
    - Quantity：購入時に受け取れる商品の個数を設定。
    - Data：任意の文字列を自由に設定できる。スクリプトで参照できるので必要に応じて設定。
 
-### ストア関連の設定
+## ストア関連の設定
 
-- Store ID Overrides：ストアごとに異なるProductIDを設定できる。（一番上で設定したProductIDを上書き）
-   - 基本的には、どのストアでも一番上で設定したProductIDを使いまわすようUnityで推奨されているが、ストアの規約などでそれが難しい場合に設定する。
+- Store ID Overrides：ストアごとに異なるProductIDを設定できる。（基本設定のProductIDを上書き）
+   - どのストアでも、基本的には「基本設定」のProductIDを使いまわすようUnityで推奨されているが、ストアの規約などでそれが難しい場合に設定する。
 
-#### Google Playストア
+### Google Playストア
 
 - Google Configuration：Google Playストアに関する設定。  
 ※ここで設定した内容をGoogle Playストア向けにエクスポートする際に必要  
@@ -81,24 +81,23 @@ File、Edit等の左上のメニューから **「Services/In-App Purchasing/IAP
    - Pricing Template：ストア側で設定した価格テンプレートを設定。  
    ※TODO：ストアの情報を使用した検証の際に、詳しく調べる。
 
-#### App Store
+### App Store
 
 - Apple Configuration：Apple Storeに関する設定。
    - Price Tier：ストア側で定められている価格帯を設定する。  
    ※日本円の価格表記とTierは[こちら](https://k-tai.watch.impress.co.jp/docs/column/value/1465359.html)で確認できる。
-   - Screenshot path：App Storeでは、アプリの課金画面のスクリーンショットを設定する必要があるとのこと。  
-   ※ひとまず、検証時には仮で設定して、あとで差し替える。
+   - Screenshot path：App Storeでは、アプリの課金画面のスクリーンショットを設定する必要がある。  
 
-### その他の設定
+## その他の設定
 - Automatically initialize UnityPurchasing（以下AIU）：課金処理の初期化を自動で行ってくれる（Unity推奨）
-   - 調査したところ、UnityPurchasing.Initializeを自動で呼び出してくれるが、初期化の成功/失敗などの課金に関するイベントを呼んでほしい場合は、指定のインターフェースをこのInitializeに渡す仕組みになっている都合上、そういった場合は、手動で初期化を呼ぶ必要がありそう。
+   - UnityPurchasing.Initializeを自動で呼び出してくれる。
 - Automatically initialize Unity Gaming Service：UGSの初期化を自動で行ってくれる
-   - ただし、このオプションを使用するには、上記のAIUもオンにする必要があるため「UnityPurchasing.Initialize」を手動で呼ぶ（AIUをオフにする）場合は、こちらも手動で呼ぶ必要がある。
+   - ただし、このオプションを使用するには、上記AIUもオンにする必要があるため「UnityPurchasing.Initialize」を手動で呼ぶ場合は、こちらも手動で呼ぶ必要がある。
 - Catalog Export：
 - Apple SKU：
 - Apple Team ID：
 
-# 課金対応時に気を付けるポイント
+# 気を付けるポイント
 - App Storeでは購入状態を復元する「復元ボタン」の設置が必須で、逆にGoogle Playストアでは不要。
    - Google Playストアの場合は、アプリ起動時に自動で復元処理が行われる。
 - 「復元ボタン」と「購入ボタン」と同じ画面に配置する必要がある。
