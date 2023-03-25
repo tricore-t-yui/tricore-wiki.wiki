@@ -182,3 +182,22 @@ UnityIAPWrapper.State state = UnityIAPWrapper.Instance.CurrentState;
 4. RestoreRequest : リストア（復元）のリクエスト直後
 5. PaidProductAfterProcess : ストア決済後の"後処理"
 6. ProcessingState:購入処理中（３～５のいずれか）
+
+# 課金システム用の用意している独自の例外
+
+### UnityIAPUninitializedException
+
+UnityIAPWrapperの初期化が完了していないのに、機能にアクセスしようとしたとき。
+
+### ProductNotFoundException
+
+指定のProductIDの課金種別がUnityエディタ側の設定に存在しなかったとき。
+
+### StoreProductNotFoundException
+
+指定のProductIDの課金種別がストア側の設定に存在しなかったとき。
+
+### ProductAfterProcessHandlerUnregisteredException
+
+設定されているProductIDの中で、IPurchasePaidProductAfterProcessHandlerが設定されていないものがあったとき。  
+初期化の直前に呼ばれます。
