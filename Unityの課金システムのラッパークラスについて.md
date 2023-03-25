@@ -2,7 +2,7 @@
 
 Unityの課金システムに **「In-App Purchasing」** というものがありますが、そちらを扱いやすいようにラップしたものを実装しましたので、扱い方を以下にまとめます。
 
-別資料の[Unityの課金システムについて（セットアップ編）](https://github.com/tricore-t-yui/tricore-wiki/wiki/Unity%E3%81%AE%E8%AA%B2%E9%87%91%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%EF%BC%89)の各種設定が済んでいる前提です。
+別資料の[1_Unityの課金システムについて（セットアップ編）](https://github.com/tricore-t-yui/tricore-wiki/wiki/Unity%E3%81%AE%E8%AA%B2%E9%87%91%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%EF%BC%89)の各種設定が済んでいる前提です。
 
 # 初期化前の準備
 
