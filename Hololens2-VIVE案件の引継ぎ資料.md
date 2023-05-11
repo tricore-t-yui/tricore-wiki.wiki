@@ -213,6 +213,7 @@ public class RecognissimoTest : MonoBehaviour
 <summary>※2：SpeechGenerationForNPCについて</summary>
 
 　　Amazon Pollyを使用してるのでなしってことでしたが念のため使い方はまとめておきます  
+　　Quest2で動作確認済み  
 　　もとはエディタ上でテキストから音声合成してAudioClipを作成するツールなので、エディタのソースから必要な部分だけ抜き出して使う形になります  
 　　アセット内に固有のクラスやライブラリがあるわけではないので、処理を抜き出してしまったらアセットは消してしまって問題ないです  
 
