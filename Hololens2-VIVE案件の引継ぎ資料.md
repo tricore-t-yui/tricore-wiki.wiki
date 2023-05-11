@@ -17,7 +17,7 @@
 　　こちらも英単語を読ませるときは工夫が必要そう（辞書データをOpenJTalkのものを使用しているため）  
 
 ### ・Androidのネイティブ機能（Windows = ✕、Android = ◯）
-　　[この記事](https://baba-s.hatenablog.com/entry/2023/02/21/090000)で紹介されてるラッパーを使って導入
+　　[Speech And Text in Unity iOS and Unity Android](https://baba-s.hatenablog.com/entry/2023/02/21/090000)というラッパーを使って導入  
 　　Quest2で試してみたがうまく動作せず  
 　　音声認識機能の方を呼び出そうとしてる人がいたが呼び出せなかったそうなのでネイティブ機能は使えないっぽい？  
 　　VIVEなら使えるってこともあるかもしれないがどうだろうなぁ…って感じ  
