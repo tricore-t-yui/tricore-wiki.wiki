@@ -50,6 +50,8 @@ VIVEをネットに繋いでいいということになれば外部サービス�
 　・Google Cloud  
 　・Microsoft Azure  
 　・Amazon Polly（**SpeechGenerationForNPC（※2）** がAmazon Pollyを使う形になってるのでそれを使えばおそらく追加で料金はかからない）  
+どうしてもオフラインじゃなきゃダメって言われたら…OpenJTalkかVOICEVOXで頑張って対応って感じでしょうか  
+一応VOICEVOXの方はQuest2でアプリに組み込めたらしき人がいました（https://twitter.com/ogacyo/status/1653356658905739266?s=20）  
 
 STT機能については、前述したもの（以下ではDictationRecognizer=Ｄ、Recognissimo=Ｒとします）どちらを使ってもよさそうです  
 個人的には語彙が問題なさそうならＲでいいんじゃないかと思います（オフラインで動くし）  
