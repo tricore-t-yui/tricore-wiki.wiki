@@ -62,6 +62,47 @@
 - 処理が1行(1カンマ)なら1行にまとめても良い
 - 処理が2行以上の場合はブロックをインデントで揃える
 
+### boolの判定
+- boolの判定は簡潔に記述する
+```
+// NG
+if (a == true) { }
+
+// OK
+if (a) { }
+
+// NG
+if (a == false) { }
+
+// OK
+if (!a) { }
+```
+
+### UnityEngine.Objectの扱い
+- UnityEngine.Objectをそのまま条件式に入れるのは禁止
+```
+// NG
+if (UnityEngine.Object) { }
+
+// OK
+if (UnityEngine.Object != null) { }
+```
+- また、UnityEngine.Objectの参照にnull条件演算子(?.)、NULL合体演算子(??)の使用も原則禁止
+- 詳しくは参考リンクを参照[参考1](https://forum.unity.com/threads/deprecation-of-operator-overload-and-fake-null-for-unityengine-object.1107368/)[参考2](https://blog.unity.com/technology/custom-operator-should-we-keep-it)
+
+### GameObject を Instantiate したときは必ず親を指定する
+```
+// NG
+Instantiate(prefab);
+
+// OK
+Instantiate(prefab, parentTransform);
+
+// OK
+var go = Instantiate(prefab);
+go.transform.SetParent(parentTransform);
+```
+
 ### コメント
 - クラスおよび関数にかならず summary コメントを記述
 - 引数、返り値、ジェネリックなどのパラメータの説明は必ず書く
