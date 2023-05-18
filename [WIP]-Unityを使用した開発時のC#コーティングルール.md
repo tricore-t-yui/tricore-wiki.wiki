@@ -80,15 +80,19 @@
 
 #### 記述例
 - Type: Author 内容
-`// FIXME: t.yui 動作確認するための暫定実装。ベータ版以降に修正予定`
+```
+// FIXME: t.yui 動作確認するための暫定実装。ベータ版以降に修正予定
+```
 - ドキュメント内に記載する場合はドキュメントの最後の行に記載する
-`/// <summary>`
-`/// 名前を取得`
-`/// </summary>`
-`/// <param name="id">対象ID</param>`
-`/// <returns>名前</returns>`
-`/// FIXME: t.yui 修正が必要`
-`string GetName(int id)`
-`{`
-    `return "Name" + id.ToString();`
-`}`
+```
+/// <summary>
+/// 名前を取得  
+/// </summary>  
+/// <param name="id">対象ID</param>
+/// <returns>名前</returns>
+/// FIXME: t.yui 修正が必要
+string GetName(int id)
+{
+    return "Name" + id.ToString();
+}
+```
