@@ -102,3 +102,57 @@ string GetName(int id)
 デバッグ用のシンボルは _DEBUG を使ってください  
 インデントなしで記述してください
 
+### 推奨される定義順
+#### 大項目
+- using
+- 外部の名前空間 を using する場合はファイル上部に固めて記述する
+- (このクラスが属する)namespace
+- alias としての using (名前空間に別名をつける場合)
+- クラス内定義
+    - クラス内interface
+    - クラス内enum
+    - クラス内クラス
+- 定数
+- static変数
+- シリアライズフィールド(SerializeField)
+- メンバ変数（パブリックメンバにするぐらいならプロパティ）
+- プロパティ
+- static関数、staticコンストラクタ
+- コンストラクタ
+- 独自 public な On 〜関数
+- その他の public な関数
+- その他の protected な関数
+- その他の private な関数
+- ひとまとまりの定義 または 処理の流れ を意識させたい場合はこの限りではない
+
+#### 中項目(同じ大項目での定義順)
+- public
+- protected
+- private(privateは記述しない)
+
+#### 小項目(同じ中項目での定義順)
+- 付いていないものより付いているものを優先する
+- abstract
+- async
+- static
+- readonly
+- virtual
+- override
+- const (基本的に使わない)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
