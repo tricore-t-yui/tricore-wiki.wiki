@@ -96,3 +96,9 @@ string GetName(int id)
     return "Name" + id.ToString();
 }
 ```
+
+### プリプロセッサディレクティブ
+- #if  
+デバッグ用のシンボルは _DEBUG を使ってください  
+インデントなしで記述してください
+
