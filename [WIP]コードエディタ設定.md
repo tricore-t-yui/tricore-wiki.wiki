@@ -16,7 +16,7 @@ https://drive.google.com/file/d/13zT4qwvjw9wJ9w2OhzN7IWvfPxuz132n/view?usp=shari
         - スペルミスを指摘してくれる拡張機能
         - プロジェクト固有の英単語を使う場合はVSCode設定ファイルに追記する必要がある(例：Gacha)
     - Gitlens - Git supercharged
-        - Gitの履歴をもとにコード上で最後に誰が変更を行ったかなどを見れるようになる
+        - 行単位で誰が変更を行ったかなどを見れるようになる
 
 - 推奨
     - Auto-Using for C#
