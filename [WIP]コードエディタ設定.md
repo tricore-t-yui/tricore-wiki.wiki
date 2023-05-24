@@ -2,7 +2,7 @@
 1. VS Codeをインストール
     - https://code.visualstudio.com/download
 2.  下記に記載している必須の拡張機能を追加
-3.  [エディタのフォーマッタファイル](https://drive.google.com/file/d/18EsN4WPHtawYj0D9Hz4UkcU6T04wMj_P/view?usp=sharing)、[VSCode設定ファイル](https://drive.google.com/file/d/13zT4qwvjw9wJ9w2OhzN7IWvfPxuz132n/view?usp=sharing)を適応
+3.  [エディタのフォーマッタファイル](https://drive.google.com/file/d/18EsN4WPHtawYj0D9Hz4UkcU6T04wMj_P/view?usp=sharing)、[VSCode設定ファイル](https://drive.google.com/file/d/13zT4qwvjw9wJ9w2OhzN7IWvfPxuz132n/view?usp=sharing)を適用
 
 ### 拡張機能
 - 必須
