@@ -6,10 +6,11 @@
 [夕鬼](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E5%A4%95%E9%AC%BCWiki)
 
 # 共通開発ルール
-- [C#コーディングルール](https://github.com/vm-t-yui/btman-int1/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB)
+- [C#コーディングルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/Unity%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E9%96%8B%E7%99%BA%E6%99%82%E3%81%AEC%23%E3%82%B3%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB)
 - [Githubでのプルリクエストとブランチ分けのルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/Github%E3%81%A7%E3%81%AE%E3%83%97%E3%83%AB%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%81%A8%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E5%88%86%E3%81%91%E3%83%AB%E3%83%BC%E3%83%AB)
 - [フォルダ分けルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E5%88%86%E3%81%91%E3%83%AB%E3%83%BC%E3%83%AB)
   - [Unityフォルダ分けルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/UnityProject%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E5%88%86%E3%81%91%E3%83%AB%E3%83%BC%E3%83%AB)
+- [コードエディタ設定](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E3%82%B3%E3%83%BC%E3%83%89%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E8%A8%AD%E5%AE%9A)
 - Redmine運用ルール (未作成)
 - 週定例 (未作成)
 - 月末定例 (未作成)
