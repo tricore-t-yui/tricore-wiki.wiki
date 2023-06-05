@@ -95,7 +95,7 @@ if (UnityEngine.Object) { }
 if (UnityEngine.Object != null) { }
 ```
 - また、UnityEngine.Objectの参照にnull条件演算子(?.)、NULL合体演算子(??)の使用も原則禁止
-- 詳しくは参考リンクを参照[参考1](https://forum.unity.com/threads/deprecation-of-operator-overload-and-fake-null-for-unityengine-object.1107368/)[参考2](https://blog.unity.com/technology/custom-operator-should-we-keep-it)
+- 詳しくは参考リンクを参照[参考1](https://forum.unity.com/threads/deprecation-of-operator-overload-and-fake-null-for-unityengine-object.1107368/)[参考2](https://blog.unity.com/technology/custom-operator-should-we-keep-it)[公式の動画](https://www.youtube.com/watch?v=UIwQmpQTtA4)
 
 ### GameObject を Instantiate したときは必ず親を指定する
 ```
