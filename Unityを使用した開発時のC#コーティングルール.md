@@ -170,7 +170,7 @@ string GetName(int id)
 - 独自 public な On 〜関数
 - その他の public な関数
 - その他の protected な関数
-- その他の private な関数
+- その他の private な関数(Start, UpdateなどReflection依存の関数もここに)
 - ひとまとまりの定義 または 処理の流れ を意識させたい場合はこの限りではない
 
 #### 中項目(同じ大項目での定義順)
