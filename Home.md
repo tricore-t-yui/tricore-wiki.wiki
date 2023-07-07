@@ -54,12 +54,9 @@
 ## Redmine
 - タスク粒度は運用しながら確定していく
   - モック版で練習がてら使うのはいいですが、プロジェクトを分けたうえで、時間をかけない（締め設定しないとか
-- **Googleの仮想サーバーを使っていてお金がかかるので、画像や動画等で極端に大きいファイルはアップロードしない**
-  - Redmine上でのWikiは原則禁止。GithubWikiを使う
-- [YuoniRedmineのアドレスはここ](http://35.212.133.229/)
-   - tricore-苗字頭文字-名前（例：tricore-t-yui）、デフォルトパスTricore01で入れます
-- [TricoreのRedmine](https://tricore.ddns.net/)
-   - 事務所のRasberryPiを使って立ててます
+- [TricoreのRedmine](https://tricore.sytes.net/)
+   - 事務所の自社サーバーを使って立ててます
+   - 利用する際はアカウント登録と承認が必要なので、由比または居本までご連絡ください
 
 ## TricoreSlackApp (フリーザ様)
 - Webサービスやアドレスが多岐にわたるので、フル活用したい
