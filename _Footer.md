@@ -1,2 +1,1 @@
-LUTを使用する場合はBeautifyの中のAdd OverrideからColor Lookupを選択する。
-Color Lookupの中のLookup TextureにLUTテクスチャをドラッグする。
+ 
