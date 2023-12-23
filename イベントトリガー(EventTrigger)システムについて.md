@@ -2,7 +2,7 @@
 
 * 時間発生、当たり発生、視線発生によって、直下のEventObjectを起動させる。
 * 当たり判定と視線当たり判定で起動する場合、何かしらのCollider(Trigger)とRigidbodyが必要。
-* インタラクトで起動する場合、TagとLayerをInteractにする必要がある。
+* インタラクトで起動する場合、TagとLayerをInteractにし、IntearactAreaをAddComponentする必要がある。
 
 # イベントオブジェクト (EventObject)
 
