@@ -3,7 +3,8 @@
 - [くわしくはここ](https://qiita.com/tbpgr/items/989c6badefff69377da7)
 
 # プロジェクト別ページ
-[夕鬼](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E5%A4%95%E9%AC%BCWiki)
+- [夕鬼](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E5%A4%95%E9%AC%BCWiki)
+- [SP(L/R)ITE](https://github.com/tricore-t-yui/tricore-wiki/wiki/SPLRITE)
 
 # 共通開発ルール
 - [C#コーディングルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/Unity%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E9%96%8B%E7%99%BA%E6%99%82%E3%81%AEC%23%E3%82%B3%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB)
