@@ -3,7 +3,7 @@
 
 ## ゲームデザイナー参考URL集
 * [イベントトリガー](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%83%88%E3%83%AA%E3%82%AC%E3%83%BC(EventTrigger)%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-* [シナリオデータの仕様](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BB%95%E6%A7%98(SPLRITE%E6%BA%96%E6%8B%A0%EF%BC%89)
+* [SPLRITEシナリオデータの仕様](https://github.com/tricore-t-yui/tricore-wiki/wiki/SPLRITE%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BB%95%E6%A7%98)
 
 ## アート参考URL集
 > TextureSheet、FlipBook関連
