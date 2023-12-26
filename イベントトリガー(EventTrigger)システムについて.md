@@ -5,8 +5,8 @@
 * インタラクトで起動する場合、TagとLayerをInteractにし、IntearactAreaをAddComponentする必要がある。
 * 通常のインタラクト範囲に加え、さらに視線によるインタラクト範囲制限を追加する場合、下記画像の設定が必要になる
 
-<img src="picture/yuoni/EventInteractEyeObject1.png" width="">
-<img src="picture/yuoni/EventInteractEyeObject2.png" width="">
+![EventInteractEyeObject1](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/EventInteractEyeObject1.png)
+![EventInteractEyeObject2](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/EventInteractEyeObject2.png)
 
 # イベントオブジェクト (EventObject)
 
