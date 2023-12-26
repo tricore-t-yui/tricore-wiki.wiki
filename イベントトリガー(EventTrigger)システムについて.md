@@ -6,7 +6,7 @@
 * 通常のインタラクト範囲に加え、さらに視線によるインタラクト範囲制限を追加する場合、下記画像の設定が必要になる
 
 ![EventInteractEyeObject1](https://github.com/tricore-t-yui/tricore-wiki/assets/47301503/1bbb9fbd-9f64-46a3-99b4-a1e6401aed24)
-![MissingScript](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/EventInteractEyeObject2.png)
+![EventInteractEyeObject2](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/EventInteractEyeObject2.png)
 
 # イベントオブジェクト (EventObject)
 
