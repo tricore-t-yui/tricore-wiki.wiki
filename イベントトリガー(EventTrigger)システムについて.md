@@ -3,6 +3,10 @@
 * 時間発生、当たり発生、視線発生によって、直下のEventObjectを起動させる。
 * 当たり判定と視線当たり判定で起動する場合、何かしらのCollider(Trigger)とRigidbodyが必要。
 * インタラクトで起動する場合、TagとLayerをInteractにし、IntearactAreaをAddComponentする必要がある。
+* 通常のインタラクト範囲に加え、さらに視線によるインタラクト範囲制限を追加する場合、下記画像の設定が必要になる
+
+<img src="picture/yuoni/EventInteractEyeObject1.png" width="">
+<img src="picture/yuoni/EventInteractEyeObject2.png" width="">
 
 # イベントオブジェクト (EventObject)
 
