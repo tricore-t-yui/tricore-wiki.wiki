@@ -29,10 +29,10 @@
 - float arg1 : 移動先番号
 
 ### カメラ注目、カメラ注目リセット
-- string arg1 : カメラ移動のイースタイプ文字列 例：OutQuad[（イースタイプ参考）](https://game-ui.net/?p=835)
+- string arg1 : カメラ移動のイースタイプ文字列 デフォルトはOutQuad[（イースタイプ参考）](https://game-ui.net/?p=835)
 - float arg1 : ターゲットカメラ番号
 - float arg2 : fov（視野角）
-- float arg3 : 移動開始までのディレイ時間(秒)
+- float arg3 : 移動開始までのディレイ時間(秒) デフォルトは0.5
 
 # SPLRITEで追加されたイベント
 ## イベントトリガー
