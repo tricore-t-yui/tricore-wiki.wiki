@@ -45,6 +45,13 @@
 
 * チャプターとグループ番号を指定してシナリオを開始する。
 
+## EventActiveAcredaPoint
+
+* 指定したアクリーダポイントをアクティブにする。
+* 以降アクリーダ出現時には指定した場所から出現する。
+* EventScenarioと同じトリガー内に入れることで、シナリオで出てくるアクリーダの場所を指定できる
+  * EventActiveAcredaPointの方をEventScenarioより上に置かないと、アクティブなアクリーダポイントがない状態で始まるのでエラーになる
+
 ## EventSimpleInfo
 
 * Resoureces->SimpleInfo内のSimpleInfoを表示。
