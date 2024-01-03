@@ -4,6 +4,7 @@
 * 当たり判定と視線当たり判定で起動する場合、何かしらのCollider(Trigger)とRigidbodyが必要。
 * インタラクトで起動する場合、TagとLayerをInteractにし、IntearactAreaをAddComponentする必要がある。
 * 通常のインタラクト範囲に加え、さらに視線によるインタラクト範囲制限を追加する場合、下記画像の設定が必要になる
+* 視線判定に使うオブジェクト、シナリオ時注視の基点にするオブジェクト等分かりづらいシステムはUnityのインスペクタに表示される説明を参照
 
 ![EventInteractEyeObject1](https://github.com/tricore-t-yui/tricore-wiki/assets/47301503/1bbb9fbd-9f64-46a3-99b4-a1e6401aed24)
 ![EventInteractEyeObject2](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/EventInteractEyeObject2.png)
@@ -15,7 +16,6 @@
 * デフォルト非表示にする必要がある。
 * 基本はEventNormalを使う。
 * 子に音を鳴らすオブジェクトを置くことで音もならせる。（その場合は音の長さに合わせて生きている時間を調整する必要あり）
-* 視線判定に使うオブジェクト、シナリオ時注視の基点にするオブジェクト等分かりづらいシステムはUnityのインスペクタに表示される説明を参照
 
 # イベントトリガーグループ (EventTriggerGroup)
 
