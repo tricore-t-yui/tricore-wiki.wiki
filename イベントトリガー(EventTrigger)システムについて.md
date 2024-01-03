@@ -4,7 +4,7 @@
 * 当たり判定と視線当たり判定で起動する場合、何かしらのCollider(Trigger)とRigidbodyが必要。
 * インタラクトで起動する場合、TagとLayerをInteractにし、IntearactAreaをAddComponentする必要がある。
 * 通常のインタラクト範囲に加え、さらに視線によるインタラクト範囲制限を追加する場合、下記画像の設定が必要になる
-* 視線判定に使うオブジェクト、シナリオ時注視の基点にするオブジェクト等分かりづらいシステムはUnityのインスペクタに表示される説明を参照
+* インタラクト用視線判定オブジェクト等分かりづらいシステムはUnityのインスペクタに表示される説明を参照
 
 ![EventInteractEyeObject1](https://github.com/tricore-t-yui/tricore-wiki/assets/47301503/1bbb9fbd-9f64-46a3-99b4-a1e6401aed24)
 ![EventInteractEyeObject2](https://github.com/tricore-t-yui/tricore-wiki/blob/master/picture/yuoni/EventInteractEyeObject2.png)
@@ -45,6 +45,8 @@
 ## EventScenario
 
 * チャプターとグループ番号を指定してシナリオを開始する。
+* シナリオイベントがカメラ操作可能なものだった場合、カメラ移動制限の中心になるオブジェクトを指定できる
+  * イベントトリガーのインタラクト用視線判定オブジェクトを指定すると分かりやすい
 
 ## EventActiveAcredaPoint
 
