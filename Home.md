@@ -12,6 +12,7 @@
 - [フォルダ分けルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E5%88%86%E3%81%91%E3%83%AB%E3%83%BC%E3%83%AB)
   - [Unityフォルダ分けルール](https://github.com/tricore-t-yui/tricore-wiki/wiki/UnityProject%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E5%88%86%E3%81%91%E3%83%AB%E3%83%BC%E3%83%AB)
 - [コードエディタ設定](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E3%82%B3%E3%83%BC%E3%83%89%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E8%A8%AD%E5%AE%9A)
+- [gitの大文字小文字問題](https://github.com/tricore-t-yui/tricore-wiki/wiki/Git%E3%81%AE%E5%A4%A7%E6%96%87%E5%AD%97%E5%B0%8F%E6%96%87%E5%AD%97%E5%B7%AE%E5%88%A5%E5%95%8F%E9%A1%8C)
 - Redmine運用ルール (未作成)
 - 週定例 (未作成)
 - 月末定例 (未作成)
