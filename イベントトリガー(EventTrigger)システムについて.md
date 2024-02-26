@@ -63,12 +63,12 @@
 * シナリオイベントがカメラ操作可能なものだった場合、カメラ移動制限の中心になるオブジェクトを指定できる
   * イベントトリガーのインタラクト用視線判定オブジェクトを指定すると分かりやすい
 
-## EventActiveAcredaPoint
+## EventActiveAkridaPoint
 
 * 指定したアクリーダポイントをアクティブにする。
 * 以降アクリーダ出現時には指定した場所から出現する。
 * EventScenarioと同じトリガー内に入れることで、シナリオで出てくるアクリーダの場所を指定できる
-  * EventActiveAcredaPointの方をEventScenarioより上に置かないと、アクティブなアクリーダポイントがない状態で始まるのでエラーになる
+  * EventActiveAkridaPointの方をEventScenarioより上に置かないと、アクティブなアクリーダポイントがない状態で始まるのでエラーになる
 
 ## EventSimpleInfo
 
