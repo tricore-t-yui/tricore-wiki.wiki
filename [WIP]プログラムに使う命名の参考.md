@@ -3,6 +3,12 @@
 - 名前から役割や型が推測できるようにする
 - 一貫性のある命名規則にする
 
+## ～可能という意味合いの変数や関数
+- can 動詞
+    - 例：CanMovePlayer、CanLoadSaveData
+- is 動詞+able（トライコアでは主にこっちを使う）
+    - 例：IsMovablePlayer,IsLoadableSaveData
+
 ## データクラス関連
 - Data
     - 色々な値をまとめたデータ群を表すときに使う
