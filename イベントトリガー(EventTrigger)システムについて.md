@@ -107,4 +107,13 @@
 * 番号を指定して鍵を取得する。
 
 ## EventSketchBookTrigger
+
 * イベントトリガーに信号を送るだけ。システム都合上作ったので編集者が使うことはない。
+
+## EventChangeBgm
+
+* 番号を指定してBGMを変更する
+
+## EventChangeStepSound
+
+* 番号を指定して足音を変更する
