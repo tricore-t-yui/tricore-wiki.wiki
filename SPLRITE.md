@@ -6,6 +6,7 @@
 * [SPLRITEシナリオデータの仕様](https://github.com/tricore-t-yui/tricore-wiki/wiki/SPLRITE%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E4%BB%95%E6%A7%98)
 * [アクリーダ出現システム](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E3%82%A2%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%80%E5%87%BA%E7%8F%BE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)
 * [SPLRITEスケッチブックについて](https://github.com/tricore-t-yui/tricore-wiki/wiki/SPLRITE%E3%82%B9%E3%82%B1%E3%83%83%E3%83%81%E3%83%96%E3%83%83%E3%82%AF%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+* [EaseType(イースタイプ)による補間挙動について](https://game-ui.net/?p=835)
 
 ## アート参考URL集
 > TextureSheet、FlipBook関連
