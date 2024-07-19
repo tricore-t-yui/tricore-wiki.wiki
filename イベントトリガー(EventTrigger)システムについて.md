@@ -114,6 +114,10 @@
 
 * 番号を指定してBGMを変更する
 
+## EventStopBgm
+
+* BGM停止させる
+
 ## EventChangeStepSound
 
 * 番号を指定して足音を変更する
