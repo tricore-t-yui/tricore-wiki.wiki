@@ -121,3 +121,7 @@
 ## EventChangeStepSound
 
 * 番号を指定して足音を変更する
+
+## EventChangeScene
+
+* シーン切り替え
