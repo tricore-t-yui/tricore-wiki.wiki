@@ -17,6 +17,12 @@
 - 話者データはUnity側のScenarioDataにて設定されている
 - 話者を増やした場合は手動でエクセル側のDataや入力ルールを弄る必要がある
 
+## ボイス再生
+- テキスト表示イベントにサウンドIDが設定されていた場合、ボイスとして再生を行う
+- このときアクリーダであれば自動でAkridaControllerの「アクリーダボイス用Audio(3D設定用)」の設定で、アクリーダの位置（0地点＋AkridaVoiceSettingのPosition)でボイスが再生される
+- アクリーダ以外の場合、float arg1に指定されたインデックスでScenarioVoicePositionManager内のAusioSourceリストの設定と位置でボイスを再生する
+  - アクリーダの場合でも、float arg1に数値が設定されていればScenarioVoicePositionManagerの設定で再生を行う
+
 ## string argとfloat arg
 - 無限にデータ列が増えるので、列が増えすぎるのを防止するために、イベント種別によって役割が変わるものをstring arg、float argにまとめている
 - それぞれのイベントでどういった役割になるかは上部セルに記載
@@ -31,7 +37,7 @@
 
 ## argを使うイベント
 ### テキストイベント
-- float arg1 : （設定されていれば）ScenarioVoicePositonManagerのボイス再生ポジションインデックス
+- float arg1 : （設定されていれば）ScenarioVoicePositonManagerのボイス再生設定用AudioSourceインデックス
 
 ### 音再生系のイベント
 - float arg1 : ピッチ
