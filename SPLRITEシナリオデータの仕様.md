@@ -25,6 +25,8 @@
   - これら設定用のAudioSourceを使うときは、AudioMixerの設定に注意すること（アクリーダなのにジーン用のAudioMixerだったり、ボイス用以外のAudioMixerだったりが無いように注意）
   - 設定用AudioSource側でvolume等もいじれる。2Dにしてピッチを弄ったりすることも可能
 - float arg1が設定されていない場合は2Dで再生される
+  - この時のデフォルトボリュームはシナリオデータで定義されている
+  - デフォルト以外で再生する場合はScenarioVoicePositionManagerを使う
 
 ## string argとfloat arg
 - 無限にデータ列が増えるので、列が増えすぎるのを防止するために、イベント種別によって役割が変わるものをstring arg、float argにまとめている
