@@ -22,6 +22,9 @@
 - このときアクリーダであれば自動でAkridaControllerの「アクリーダボイス用Audio(3D設定用)」の設定で、アクリーダの位置（0地点＋AkridaVoiceSettingのPosition)でボイスが再生される
 - アクリーダ以外の場合、float arg1に指定されたインデックスでScenarioVoicePositionManager内のAusioSourceリストの設定と位置でボイスを再生する
   - アクリーダの場合でも、float arg1に数値が設定されていればScenarioVoicePositionManagerの設定で再生を行う
+  - これら設定用のAudioSourceを使うときは、AudioMixerの設定に注意すること（アクリーダなのにジーン用のAudioMixerだったり、ボイス用以外のAudioMixerだったりが無いように注意）
+  - 設定用AudioSource側でvolume等もいじれる。2Dにしてピッチを弄ったりすることも可能
+- float arg1が設定されていない場合は2Dで再生される
 
 ## string argとfloat arg
 - 無限にデータ列が増えるので、列が増えすぎるのを防止するために、イベント種別によって役割が変わるものをstring arg、float argにまとめている
