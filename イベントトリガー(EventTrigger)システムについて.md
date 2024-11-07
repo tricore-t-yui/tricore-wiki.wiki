@@ -114,6 +114,10 @@
 
 * 番号を指定してBGMを変更する
 
+## EventChangeCurrentBgmVolume
+
+* 再生中のBgmのボリュームを変更する
+
 ## EventStopBgm
 
 * BGM停止させる
