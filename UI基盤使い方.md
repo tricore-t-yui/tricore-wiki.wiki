@@ -27,7 +27,9 @@
 
 ### Child UI Prefab Creations
 自身の子に設定したいUIContainerやUIViewのうち、プレハブから生成したいものをこのリストに設定する。
-- UI Prefab (UIPrefabReference) : 生成したいプレハブ（Projectウィンドウのプレハブしかアタッチできない）
+- UI Prefab: 生成したいプレハブ
+  - このパラメータは「UIPrefabReference」というUI基盤独自のクラスで表示しており、Projectウィンドウ内のUIプレハブしかアタッチできません。  
+単に「UIContent」をSerializeFieldで表示するだけだと、シーンに配置済みのUIもアタッチできてしまうため、このようなクラスを用意しました。
 - Id : 生成されたUIに割り当てる識別ID
 - Parent Transform : 生成時のヒエラルキー上の親オブジェクト
 - Load On Parent Loaded : 親（自身）のロードと同時に即時生成するかどうか
