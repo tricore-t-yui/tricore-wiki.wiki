@@ -171,3 +171,11 @@
 
 - void SetExternalParameter< TParameter >(TParameter parameter)
   - 遷移時にUIContainerに渡す、TParameter型のパラメータを設定する
+
+## IParameterizable< TParameter >
+- 遷移するUIContainerに任意の型のパラメータを渡すときに必要なインタフェース。
+- パラメータを受け取りたい対象のUIContainerにこのインターフェースを実装する。
+
+### 関数群
+- InitializeWithParameter(TParameter parameter)
+  - UIContainerの遷移時にパラメータが設定されていた場合、初期化の前にInitializeWithParameterが呼ばれ、引数にパラメータが渡ってくる。
