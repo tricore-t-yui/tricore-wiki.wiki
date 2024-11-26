@@ -1,13 +1,16 @@
 # 使用可能なクラスやインタフェース一覧
 
+下記以外のクラスについては、UI基盤側が使用するものなので見る必要なし。  
+下記のクラスについても、このドキュメントに記載のない機能についてはUI基盤のみで使用する。
+
 - UIContainer
 - UIView
-- IParameterizable< TParameter >
 - UIAnimationAsset
 - UIIDCollectionAsset
 - UICreationParameter
 - UIContainerNavigator
 - UIContainerTransitionOptions
+- IParameterizable< TParameter >
 
 # 各クラスの機能詳細
 ## UIContainer
@@ -35,7 +38,7 @@
 - UI Instance : シーンに配置済みのUI
 - Id : UIに割り当てる識別ID
 
-### その他
+### その他パラメータ
 - Default Parameter Asset  
   - UIのデフォルト設定のパラメータがまとめられた「DefaultUIBasicParameterAsset」というアセットがあるのでこれをアタッチする。
 
@@ -45,7 +48,126 @@
 - Transition Disabled On Deselect  
   - 他のUIContainerに遷移してフォーカスが外れた時に、インタラクションを無効にするかどうか
 
+### 関数群
+- TContainer GetChildContainerByID< TContainer >(string id)
+  - 引数のIDに一致する子のUIContainerの参照を取得する
+
+- TUIView GetUIViewByID< TUIView >(string id)
+  - 引数のIDに一致する配下のUIViewの参照を取得する
+
+- TContainer GetChildContainerFirstByType< TContainer >()
+  - TContainer型と一致する子のUIContainerの参照を取得する
+  - 複数存在する場合は、最初にヒットしたものを返す
+
+- TUIView GetUIViewFirstByType< TUIView >()
+  - TUIView型と一致する配下のUIViewの参照を取得する
+
+- void RequestPushChild(string id, UIContainerTransitionOptions options)
+  - 引数のIDに一致する子のUIContainerの遷移を行い、フォーカスを子に移動
+  - 遷移履歴の末尾に追加
+
+- void RequestChangeChild(string id, UIContainerTransitionOptions options)
+  - 引数のIDに一致する子のUIContainerの遷移を行い、フォーカスを子に移動
+  - 遷移履歴の末尾を差し替え
+
+- void RequestClose()
+  - 自身を閉じて、フォーカスを親のUIContainerに戻す
+  - 遷移履歴の末尾を削除
+
+- void SetInteractable(bool value)（未実装）
+  - 自身と配下にあるUIContainerとUIViewのインタラクションの状態を変更する
+  - true→falseで操作不可、false→trueでfalseにする前のインタラクションの状態に復帰
+
+※遷移系の関数について補足：
+- 引数のidに一致するUIが既にシーンに配置済みであれば、そのUIを使用して遷移する。
+- シーンに存在しなければ、インスペクタ上にプレハブとして設定されているか探して、あればそのプレハブから生成して遷移する。
+- どちらも存在しなければ、idの設定ミスなので例外となる。
+
 ## UIView
 - UIの各表示物の表示制御を行う。
 - UIContainerの配下のオブジェクトのうち、アニメーションで表示切替を行いたい表示物に、このクラスを継承した派生クラスをアタッチする。
 - UIViewはひとつのUIContainerで複数表示制御可能なので、そのUIの中で個別に表示切替を行いたい表示物が複数あれば、その数だけ派生クラスを用意してアタッチする。
+
+### Override Parameters/Transition Parameters
+（内容はUIContainerと同じ）
+
+### 関数群
+- UIOperationHandler OpenAsync(Selectable initSelectedContent = null)
+  - UIViewを開く
+  - initSelectedContent : 開くと同時に選択状態にしたいオブジェクト
+
+- UIOperationHandler CloseAsync(bool destroyOnClosed)
+  - UIViewを閉じる
+  - destroyOnClosed : 閉じると同時に破棄するかどうか
+
+- TryGetSelectablesByType< TSelectable >(out IEnumerable< TSelectable > selectables)
+  - TSelectableに一致する配下のSelectableオブジェクトを集める
+
+- void SetSelectedContent(Selectable interactableContent)
+  - 引数に指定したSelectableを選択状態にする
+  - nullを入れたら選択解除
+
+- void SetInteractable(bool value)（未実装）
+  - （挙動はUIContainerと同じ）
+
+## UIAnimationAsset
+- UIのアニメーションを制御するクラス。個々のアニメーションごとに存在する。
+- フェード以外の特殊なアニメーションを再生したい場合に、このクラスを継承して実装を行う。
+
+## 関数群
+- virtual void OnStart()
+  - 再生開始の瞬間に呼ばれるコールバック
+
+- virtual void OnInitialized(GameObject animationRoot)
+  - 初期化の瞬間に呼ばれるコールバック
+
+- abstract void OnCancelRequest();
+  - アニメーションが再生中にキャンセルされたときに呼ばれるコールバック
+  - アニメーションを中断する際の処理を必ず実装する
+    - 途中でステートが変わって別のアニメーションが割り込んでくるときがあるため
+
+## UIIDCollectionAsset
+- UIContainerやUIViewごとの個々のUIを識別するIDを管理するクラス。
+- IDの追加や削除が行える。
+
+<img src="Contents/UIBaseSystem/UIIDCollection_Inspector.png" width="">
+
+## UICreationParameter
+- プレハブからUIを生成して表示する際に必要なパラメータまとめたクラス。
+- UIContainerで実装されたUIを画面に表示するときの手順として、このクラス型の変数に「SerializeField」を付け、インスペクタで表示するUIに関する設定を行い、その変数をUIContainerNavigatorに渡す。
+
+### パラメータ群
+いずれもSerializeFieldがついていて、インスペクタ上で設定する。
+
+- UIPrefabReference uiPrefab
+  - 生成して表示するUIのプレハブ
+
+- string id
+  - 生成したUIを識別するID
+
+- Transform parentTransform
+  - 生成時のヒエラルキー上の親オブジェクト
+
+## UIContainerNavigator
+- 各種UIの遷移に関する制御を行うクラス。
+- パラメータを渡してUIを表示したり、既に表示されているUIを閉じたりできる。
+
+### 関数群
+- static void RequestOpen(UICreationParameters creationParameters, UIContainerTransitionOptions options = null)
+  - 引数に渡した生成パラメータをもとに、UIContainerのプレハブを生成して開く。
+
+- static UIOperationHandler RequestCloseActiveAllAsync()
+  - ルートのUI含め、現在開いているUIをすべて閉じる。履歴も破棄する。
+  - UIOperationHandlerはコルーチンに対応しているので、完全に閉じきるまで待機可能。
+
+## UIContainerTransitionOptions
+- UIContainerを遷移させてUIを表示する際に、任意で設定可能なパラメータをまとめたクラス。
+- 遷移するUIContainerに任意の型のパラメータを渡したり、生成時のヒエラルキー上の親オブジェクトを指定できる。
+
+### 関数群
+- void SetParentTransform(Transform parent)
+  - プレハブから生成する際のヒエラルキー上の親オブジェクトを設定する
+  - UICreationParameterに設定されている親オブジェクトよりも、こちらの設定を優先する。
+
+- void SetExternalParameter< TParameter >(TParameter parameter)
+  - 遷移時にUIContainerに渡す、TParameter型のパラメータを設定する
