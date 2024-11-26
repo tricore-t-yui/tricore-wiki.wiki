@@ -41,6 +41,7 @@
 ### その他パラメータ
 - Default Parameter Asset  
   - UIのデフォルト設定のパラメータがまとめられた「DefaultUIBasicParameterAsset」というアセットがあるのでこれをアタッチする。
+  - UIContainerを継承する仕組み上、自動アタッチが難しいので、UI実装者側での手動アタッチを許容する。
 
 - Show On Loaded If Child  
   - 子として登録されているUIContainerの場合において、ロードと同時に表示するかどうか
