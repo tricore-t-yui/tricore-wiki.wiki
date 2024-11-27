@@ -12,6 +12,11 @@
 - UIContainerTransitionOptions
 - IParameterizable< TParameter >
 
+# 注意事項
+- UIContainerやUIViewにアタッチされているCanvasGroupのアルファ値やその他プロパティについては、直接変更することを禁止します。
+   - これらはの値はUIの遷移と連動しているため、値を直接変更されると不具合が発生する恐れがあります。
+   - UI全体の入力可否の切り替えについては、`void SetInteractable(bool value)`という関数を用意しているので、こちらを使ってください。
+
 # 各クラスの機能詳細
 ## UIContainer
 - 複数のUIViewを管理する、そのUIの親にあたるクラス。
