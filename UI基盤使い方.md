@@ -5,9 +5,9 @@
 
 - UIContainer
 - UIView
+- UIPrefabReference
 - UIAnimationAsset
 - UIIDCollectionAsset
-- UICreationParameter
 - UIContainerNavigator
 - UIContainerTransitionOptions
 - IParameterizable< TParameter >
@@ -118,6 +118,23 @@
 - void SetInteractable(bool value)（未実装）
   - （挙動はUIContainerと同じ）
 
+## UIPrefabReference
+- UIプレハブのアセットの参照を保持する際に使用するクラスです。
+- UIを表示する際は、下記のようにこのクラスを介して参照を取得し、このクラスごとUIContainerNavigatorに渡してください。
+   - このクラスを介した場合、Projectウィンドウ内のUIプレハブアセットしかアタッチできないため、誤ってシーンに配置済みのUIをアタッチしてしまうミスを防ぐ狙いがあります。
+
+```cs
+// UIプレハブの参照を受け取る
+[SerializeField]
+private UIPrefabReference uiPrefab = default;
+
+void Example()
+{
+    // UIContainerNavigatorに渡してUIを表示する
+    UIContainerNavigator.RequestOpen(uiPrefab);
+}
+```
+
 ## UIAnimationAsset
 - UIのアニメーションを制御するクラス。個々のアニメーションごとに存在する。
 - フェード以外の特殊なアニメーションを再生したい場合に、このクラスを継承して実装を行う。
@@ -139,22 +156,6 @@
 - IDの追加や削除が行える。
 
 <img src="Contents/UIBaseSystem/UIIDCollection_Inspector.png" width="">
-
-## UICreationParameter
-- プレハブからUIを生成して表示する際に必要なパラメータまとめたクラス。
-- UIContainerで実装されたUIを画面に表示するときの手順として、このクラス型の変数に「SerializeField」を付け、インスペクタで表示するUIに関する設定を行い、その変数をUIContainerNavigatorに渡す。
-
-### パラメータ群
-いずれもSerializeFieldがついていて、インスペクタ上で設定する。
-
-- UIPrefabReference uiPrefab
-  - 生成して表示するUIのプレハブ
-
-- string id
-  - 生成したUIを識別するID
-
-- Transform parentTransform
-  - 生成時のヒエラルキー上の親オブジェクト
 
 ## UIContainerNavigator
 - 各種UIの遷移に関する制御を行うクラス。
