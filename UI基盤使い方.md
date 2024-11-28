@@ -162,8 +162,8 @@ void Example()
 - パラメータを渡してUIを表示したり、既に表示されているUIを閉じたりできる。
 
 ### 関数群
-- static void RequestOpen(UICreationParameters creationParameters, UIContainerTransitionOptions options = null)
-  - 引数に渡した生成パラメータをもとに、UIContainerのプレハブを生成して開く。
+- static void RequestOpen(UIPrefabReference uiPrefab, UIContainerTransitionOptions options = null)
+  - UIPrefabReferenceのプレハブの情報からUIContainerを生成して開く。
 
 - static UIOperationHandler RequestCloseActiveAllAsync()
   - ルートのUI含め、現在開いているUIをすべて閉じる。履歴も破棄する。
