@@ -15,7 +15,6 @@
 # 注意事項
 - UIContainerやUIViewにアタッチされているCanvasGroupのアルファ値やその他プロパティについては、直接変更することを禁止します。
    - これらはの値はUIの遷移と連動しているため、値を直接変更されると不具合が発生する恐れがあります。
-   - UI全体の入力可否の切り替えについては、`void SetInteractable(bool value)`という関数を用意しているので、こちらを使ってください。
 
 # 各クラスの機能詳細
 ## UIContainer
@@ -82,10 +81,6 @@
   - 自身を閉じて、フォーカスを親のUIContainerに戻す
   - 遷移履歴の末尾を削除
 
-- void SetInteractable(bool value)（未実装）
-  - 自身と配下にあるUIContainerとUIViewのインタラクションの状態を変更する
-  - true→falseで操作不可、false→trueでfalseにする前のインタラクションの状態に復帰
-
 ※遷移系の関数について補足：
 - 引数のidに一致するUIが既にシーンに配置済みであれば、そのUIを使用して遷移する。
 - シーンに存在しなければ、インスペクタ上にプレハブとして設定されているか探して、あればそのプレハブから生成して遷移する。
@@ -114,9 +109,6 @@
 - void SetSelectedContent(Selectable interactableContent)
   - 引数に指定したSelectableを選択状態にする
   - nullを入れたら選択解除
-
-- void SetInteractable(bool value)（未実装）
-  - （挙動はUIContainerと同じ）
 
 ## UIPrefabReference
 - UIプレハブのアセットの参照を保持する際に使用するクラスです。
@@ -188,3 +180,6 @@ void Example()
 ### 関数群
 - InitializeWithParameter(TParameter parameter)
   - UIContainerの遷移時にパラメータが設定されていた場合、初期化の前にInitializeWithParameterが呼ばれ、引数にパラメータが渡ってくる。
+
+# TODO
+- 表示中のUI全体の入力可否を変更できるように
