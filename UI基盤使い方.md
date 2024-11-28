@@ -16,6 +16,10 @@
 - UIContainerやUIViewにアタッチされているCanvasGroupのアルファ値やその他プロパティについては、直接変更することを禁止します。
    - これらはの値はUIの遷移と連動しているため、値を直接変更されると不具合が発生する恐れがあります。
 
+- 親のUIContainerから子のUIContainerやUIViewを取得する場合において、SerializeFieldを使用するのを禁止にします。
+   - UIContainerの`GetChildContainerByID`や`GetUIViewByID`などのGet系関数を使用して取得してください。
+   - もしこれらの関数使用で対応できないケースがあれば、三丸までご相談ください。
+
 # 各クラスの機能詳細
 ## UIContainer
 - 複数のUIViewを管理する、そのUIの親にあたるクラス。
