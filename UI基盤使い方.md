@@ -94,6 +94,8 @@
 - UIの各表示物の表示制御を行う。
 - UIContainerの配下のオブジェクトのうち、アニメーションで表示切替を行いたい表示物に、このクラスを継承した派生クラスをアタッチする。
 - UIViewはひとつのUIContainerで複数表示制御可能なので、そのUIの中で個別に表示切替を行いたい表示物が複数あれば、その数だけ派生クラスを用意してアタッチする。
+- **UIViewの初期化を行う際は、自前でUIView側に関数を新設し、UIContainer側でその関数を呼ぶようにしてください。**
+   - UIViewの参照取得については、[こちら](https://github.com/tricore-t-yui/tricore-wiki/wiki/UI%E5%9F%BA%E7%9B%A4%E4%BD%BF%E3%81%84%E6%96%B9/_edit#%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85)の注意事項を確認してください。
 
 ### Override Parameters/Transition Parameters
 （内容はUIContainerと同じ）
