@@ -118,7 +118,7 @@
 
 ## UIPrefabReference
 - Projectウィンドウに配置されたUIプレハブ(※)をUIとして画面に表示したい場合に使用するクラスです。
-- 下記の例のように、UIPrefabReference型のメンバ変数を用意することで、インスペクタ上でUIプレハブをアタッチすることができます。
+- 下記の例のように、UIPrefabReference型のメンバ変数を用意することで、インスペクタ上でコンポーネントをアタッチするときと同じように、UIプレハブをアタッチすることができます。
 - あとは、そのメンバ変数をUIContainerNavigatorのRequestOpenに渡すことで、UIを画面に表示できます。
 
 `※UIプレハブ：UIContainerやUIViewを継承した派生クラスで実装されたUIをプレハブ化したもの`
