@@ -176,7 +176,7 @@ void Example()
 ### 関数群
 - void SetParentTransform(Transform parent)
   - プレハブから生成する際のヒエラルキー上の親オブジェクトを設定する
-  - UICreationParameterに設定されている親オブジェクトよりも、こちらの設定を優先する。
+  - 子のUIContainerやUIViewにおいて、インスペクタで設定した親オブジェクトよりも、こちらの設定を優先する。
 
 - void SetExternalParameter< TParameter >(TParameter parameter)
   - 遷移時にUIContainerに渡す、TParameter型のパラメータを設定する
