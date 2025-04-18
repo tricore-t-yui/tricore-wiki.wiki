@@ -39,4 +39,6 @@ wikiのサイドメニュー下にリポジトリのリンクが表示されて�
 widthは画像の横幅を指定する。空白で元サイズ。
 
 # その他補足
-githubでは、`[[wikiをローカルで編集したい|wikiをローカルで編集したい]]`と書くことで他のwikiへ飛べるようになるが、当然github独自の機能なので、コードエディタのプレビューには表示されない。
+- githubでは、`[[wikiをローカルで編集したい|wikiをローカルで編集したい]]`と書くことで他のwikiへ飛べるようになるが、当然github独自の機能なので、コードエディタのプレビューには表示されない。
+
+- [こういった](https://marketplace.visualstudio.com/items/?itemName=bierner.markdown-preview-github-styles)拡張機能を入れれば、プレビュー画面でもgithubと同じ見た目で確認できるようになる。
