@@ -34,5 +34,6 @@ wikiのサイドメニュー下にリポジトリのリンクが表示されて�
 <img src="Contents/wiki_clone/preview2.PNG" width="">
 
 # wikiのリポジトリに画像を追加して表示する
-
-TODO : まとめる
+`<img src="aaa/bbb.png" width="100">`
+リポジトリのルートフォルダからの相対パスを入力する。
+widthは画像の横幅を指定する。空白で元サイズ。
