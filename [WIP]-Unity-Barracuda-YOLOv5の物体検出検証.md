@@ -29,7 +29,7 @@ https://github.com/ultralytics/yolov5?tab=readme-ov-file#pretrained-checkpoints
 ## 学習済みモデルをBarracudaで使える形に変換
 
 https://github.com/tr-t-mitsumaru/ar-sandbox/tree/master/yolo-exporter  
-このExporterを使えば変換まで一括でやってくれる。
+このExporterをDockerで実行すれば変換まで一括でやってくれる。
 - ymlファイルと同階層にmodelsフォルダを作成
 - modelsフォルダにダウンロードしたptファイルを入れる
 - batファイル実行
