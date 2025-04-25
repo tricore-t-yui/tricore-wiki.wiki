@@ -38,8 +38,7 @@ modelsフォルダに変換されたonnxファイルができる。
 
 ### 詰まった点
 https://docs.ultralytics.com/modes/export/  
-この公式ドキュメントに従えば変換自体はできるが、Barracuda側の仕様のせいでこのままでは使えない。  
-Unityにインポートしたときにエラーでる。
+この公式ドキュメントに従えば変換自体はできるが、Barracuda側の仕様のせいでこのままでは使えない。
 
 https://symfoware.blog.fc2.com/blog-entry-2748.html  
 この記事に従って、変換されたファイルに手を加える必要がある。  
