@@ -10,7 +10,6 @@
 ### メリット
   - 開発コストが低く、マーカーを用意するだけでノーコードで検出できる
   - ユーザー側の操作が楽で、アプリ起動直後にそのままマーカーをカメラで移すだけでよい
-
 ### デメリット
   - 精度が微妙。端末のスペックにもよるが、マーカーがカメラに映ってから検出までにラグがある
   - エディタでの挙動確認ができず開発が手間
@@ -20,20 +19,24 @@
 - 「AR Foundation」のエディタでの挙動確認を可能にするライブラリ
 - 実機のカメラの通じてエディタに表示し、操作系の挙動確認もできる
 
+#### 参考
+- [AR Foundation Remote 2.0 (Asset Store)](https://assetstore.unity.com/packages/tools/utilities/ar-foundation-remote-2-0-201106?locale=ja-JP&srsltid=AfmBOoowxnIeUKkHIWwp2t6Dufa_hBsuTz4zRMJ7dOgNBRgnjYyUebQR)
+- [【AR Foundation Remote 2.0】Unityエディタ上で実機デバッグする](https://michikoshibuya.com/ar_foundation_remote/)
+
 ### マーカー検出の実装手順
 - AR用カメラをUnityのワールドに配置
 - 検出用のマーカー準備してプロジェクトに設定
     - マーカー用の画像は正方形であればなんでもよい
 - 検出時のロジックを実装
 
+#### 参考
+- [【AR Foundation】マーカーを使ったARを作る](https://nn-hokuson.hatenablog.com/entry/2020/11/09/133722)
+
 ### 詰まりポイント
 - 検出用マーカーの見た目がシンプルすぎたり、設定した複数のマーカー同士の違いが無さすぎるとビルドが失敗する。</br>見た目が複雑な画像を用意したり、マーカーのまわりに余白を追加すると解決する。
 
-### 参考
-- [AR Foundation Remote 2.0 (Asset Store)](https://assetstore.unity.com/packages/tools/utilities/ar-foundation-remote-2-0-201106?locale=ja-JP&srsltid=AfmBOoowxnIeUKkHIWwp2t6Dufa_hBsuTz4zRMJ7dOgNBRgnjYyUebQR)
-- [【AR Foundation Remote 2.0】Unityエディタ上で実機デバッグする](https://michikoshibuya.com/ar_foundation_remote/)
-- [【AR Foundation】マーカーを使ったARを作る](https://nn-hokuson.hatenablog.com/entry/2020/11/09/133722)
-- [ARFoundationでArucoMarkerをマーカーに指定すると"Failed to get enough key points from target image"とエラーが出てビルドできない](https://qiita.com/COCA1NE/items/fd7b733f3cd76453226a)
+#### 参考
+  - [ARFoundationでArucoMarkerをマーカーに指定すると"Failed to get enough key points from target image"とエラーが出てビルドできない](https://qiita.com/COCA1NE/items/fd7b733f3cd76453226a)
 
 
 ## OpenCV for Unity
