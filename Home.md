@@ -57,7 +57,7 @@
 ## Redmine
 - タスク粒度は運用しながら確定していく
   - モック版で練習がてら使うのはいいですが、プロジェクトを分けたうえで、時間をかけない（締め設定しないとか
-- [TricoreのRedmine](https://tricore.sytes.net/)
+- [TricoreのRedmine](http://internal.tri-core.co.jp:3000/)
    - 事務所の自社サーバーを使って立ててます
    - 利用する際はアカウント登録と承認が必要なので、由比または居本までご連絡ください
 
