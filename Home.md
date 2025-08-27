@@ -72,6 +72,8 @@
 主に社内で運用しているサービス向けの情報。  
 **何か問題があれば三丸まで。**
 ## 社内サービス
+サービスアクセス時にGoogleアカウントのログインを求められたら、普段使用しているアカウントでログインする  
+ログインしてもアクセスできない方は権限がないので三丸まで
 - [Redmine](https://redmine.tri-core.co.jp/)
 - [GitLab](https://gitlab.tri-core.co.jp/users/sign_in)（[使い方など](https://github.com/tricore-t-yui/tricore-wiki/wiki/GitLab%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)）
 - [社内の共有ファイル](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E8%87%AA%E7%A4%BE%E7%94%A8%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
