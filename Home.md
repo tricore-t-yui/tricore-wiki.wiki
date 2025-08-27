@@ -57,9 +57,9 @@
 ## Redmine
 - タスク粒度は運用しながら確定していく
   - モック版で練習がてら使うのはいいですが、プロジェクトを分けたうえで、時間をかけない（締め設定しないとか
-- [TricoreのRedmine](http://internal.tri-core.co.jp:3000/)
+- [TricoreのRedmine](https://redmine.tri-core.co.jp/)
    - 事務所の自社サーバーを使って立ててます
-   - 利用する際はアカウント登録と承認が必要なので、由比または三丸までご連絡ください
+   
 
 ## TricoreSlackApp (フリーザ様)
 - Webサービスやアドレスが多岐にわたるので、フル活用したい
@@ -68,6 +68,18 @@
 ## SourceTree
 - プログラマーはFork等別のツールを使ってもよい
 
+# 社内インフラ
+主に社内で運用しているサービス向けの情報。  
+**何か問題があれば三丸まで。**
+## 社内サービス
+- [Redmine](https://redmine.tri-core.co.jp/)
+- [GitLab](https://gitlab.tri-core.co.jp/users/sign_in)（[使い方など]()）
+- [社内の共有ファイル](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E8%87%AA%E7%A4%BE%E7%94%A8%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
+
+## 管理者向け
+
+工事中...
+
 # 検証系
-[UE4検証](https://github.com/tricore-t-yui/tricore-wiki/wiki/UE4%E6%A4%9C%E8%A8%BC)  
-[[Hololens2-VIVE案件の引継ぎ資料|Hololens2-VIVE案件の引継ぎ資料]]
+- [UE4検証](https://github.com/tricore-t-yui/tricore-wiki/wiki/UE4%E6%A4%9C%E8%A8%BC)  
+- [Hololens2-VIVE案件の引継ぎ資料](https://github.com/tricore-t-yui/tricore-wiki/wiki/Hololens2-VIVE%E6%A1%88%E4%BB%B6%E3%81%AE%E5%BC%95%E7%B6%99%E3%81%8E%E8%B3%87%E6%96%99)
