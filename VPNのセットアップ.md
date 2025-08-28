@@ -1,7 +1,6 @@
 # セットアップ
-VPN経由で社内ネットワークに接続してアクセスする
-
-VPN = 遠く離れた場所から事務所にいるときと同じように、社内ネットワークと通信できる仕組みのこと
+VPNという仕組みを用いることで、社外から社内のサービスにアクセスできるようになります。
+VPN = 自宅などから遠く離れたネットワーク（社内）と通信する仕組みのこと
 
 1. [ここ](https://www.wireguard.com/install/)から「Download Windows Installer」を選択して、接続用のソフトをダウンロード＆インストール（Macでも可）
 2. [ここ](https://drive.google.com/drive/folders/1EUAHumlNf2tkXOTo8k6ypWHrmY-vx2YH?usp=sharing)から自身の名前と同じ、接続用の設定ファイルをダウンロード
