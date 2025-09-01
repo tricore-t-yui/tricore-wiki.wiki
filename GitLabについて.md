@@ -1,7 +1,7 @@
 # サインイン情報
 - https://gitlab.tri-core.co.jp/users/sign_in
 - ユーザー名：Slackのメンション（例：三丸 → t.mitsumaru）
-- パスワード：自身が決めたパスワード
+- パスワード：init-pass　※初回ログイン後は、自身が決めたパスワードでログイン
 
 ※アカウントが存在しない方、サインインできない方は三丸まで
 
@@ -10,7 +10,7 @@
 1. ユーザー名と初期パスワード（init-pass）を入力し、「サインインする」を選択
 2. それぞれ入力して、「パスワードを更新」を選択
     - 現在のパスワード：初期パスワード
-    - 新しいパスワード：好きなパスワード
+    - 新しいパスワード：自分が決めたパスワード
     - 新規パスワードを確認：「新しいパスワード」と同じ
     - **新しいパスワードの条件**
        - 8文字以上
@@ -21,6 +21,7 @@
          - [App Store](https://apps.apple.com/jp/app/google-authenticator/id388497605)
          - [Google Play Store](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=ja)
       2. 「ワンタイムパスワード認証システムの登録」の欄の「Register authenticator」を選択
+         <img width="1112" height="735" alt="2段階認証" src="https://github.com/user-attachments/assets/a5cbbd99-c3ef-4774-a291-8090588104d0" />
       3. 表示されたQRコードを携帯のカメラアプリでアクセス
       4. アプリが開いて「トークンを追加しますか？」と出るので「はい」を選択
       5. GitLab側に戻り、以下の情報を入力して、「2要素認証アプリで登録」を選択
