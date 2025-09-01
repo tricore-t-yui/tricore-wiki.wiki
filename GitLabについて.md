@@ -1,4 +1,5 @@
 # サインイン情報
+- https://gitlab.tri-core.co.jp/users/sign_in
 - ユーザー名：Slackのメンション（例：三丸 → t.mitsumaru）
 - パスワード：自身が決めたパスワード
 
