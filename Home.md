@@ -69,7 +69,7 @@
 社内で運用中のサービスと関連するアカウント等の情報は[ここ](https://docs.google.com/spreadsheets/d/1dv37OUVd9HK61X-en0NZOzGy9kQvDyvtJb1id4gA1QU/edit?usp=sharing)を確認する。
 
 社外からサービスにアクセスしたい人は[こちら](https://github.com/tricore-t-yui/tricore-wiki/wiki/VPN%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)  
-GitLab以外のサービスは上記手順を踏まないと、社外からはアクセスできません。
+上記手順を踏まないと、社外からはアクセスできません。
 
 インフラ管理者向けの情報は[こちら](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E7%A4%BE%E5%86%85%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E6%A6%82%E8%A6%81)
 
