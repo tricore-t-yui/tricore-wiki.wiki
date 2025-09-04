@@ -66,7 +66,8 @@
 - プログラマーはFork等別のツールを使ってもよい
 
 # 社内インフラ
-主に社内で運用しているサービス向けの情報。  
+社内で運用中のサービスのアカウント等の情報は[ここ](https://docs.google.com/spreadsheets/d/1dv37OUVd9HK61X-en0NZOzGy9kQvDyvtJb1id4gA1QU/edit?usp=sharing)を確認
+
 **何か問題があれば三丸まで。**
 ## 社内サービス
 - [Redmine](https://redmine.tri-core.co.jp/)
