@@ -68,6 +68,11 @@
 # 社内インフラ
 社内で運用中のサービスと関連するアカウント等の情報は[ここ](https://docs.google.com/spreadsheets/d/1dv37OUVd9HK61X-en0NZOzGy9kQvDyvtJb1id4gA1QU/edit?usp=sharing)を確認する。
 
+## 主要サービス
+- [Redmine](https://redmine.tri-core.co.jp/)
+- [GitLab](https://gitlab.tri-core.co.jp/users/sign_in)（[使い方など](https://github.com/tricore-t-yui/tricore-wiki/wiki/GitLab%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)）
+- [社内のファイル共有](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E8%87%AA%E7%A4%BE%E7%94%A8%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
+
 社外からサービスにアクセスしたい人は[こちら](https://github.com/tricore-t-yui/tricore-wiki/wiki/VPN%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)  
 上記手順を踏まないと、社外からはアクセスできません。
 
