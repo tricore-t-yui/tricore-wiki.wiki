@@ -76,7 +76,7 @@
 社外からサービスにアクセスしたい人は[こちら](https://github.com/tricore-t-yui/tricore-wiki/wiki/VPN%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)  
 上記手順を踏まないと、社外からはアクセスできません。
 
-インフラ管理者向けの情報は[こちら](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E7%A4%BE%E5%86%85%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E6%A6%82%E8%A6%81)
+インフラ管理者向けの情報は[こちら](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E7%A4%BE%E5%86%85%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E7%AE%A1%E7%90%86%E8%80%85%E5%90%91%E3%81%91%E3%81%AE%E5%85%B1%E6%9C%89%E4%BA%8B%E9%A0%85%E3%81%BE%E3%81%A8%E3%82%81)
 
 何か問題があれば三丸まで。
 
