@@ -66,7 +66,7 @@
 - プログラマーはFork等別のツールを使ってもよい
 
 # 社内インフラ
-社内で運用中のサービスと関連するアカウント等の情報は[ここ](https://docs.google.com/spreadsheets/d/1dv37OUVd9HK61X-en0NZOzGy9kQvDyvtJb1id4gA1QU/edit?usp=sharing)を確認する。
+社内で運用中のサービスと関連するアカウント等の情報は[ここ](https://docs.google.com/spreadsheets/d/1MvagCzarcjsTf_QDVehZxGjmjPgNTbfEheEZCyG3zwg/edit?usp=sharing)を確認する。
 
 ## 主要サービス
 - [Redmine](https://redmine.tri-core.co.jp/)
@@ -74,11 +74,13 @@
 - [社内のファイル共有](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E8%87%AA%E7%A4%BE%E7%94%A8%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
 
 社外からサービスにアクセスしたい人は[こちら](https://github.com/tricore-t-yui/tricore-wiki/wiki/VPN%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)  
-上記手順を踏まないと、社外からはアクセスできません。
-
-インフラ管理者向けの情報は[こちら](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E7%A4%BE%E5%86%85%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E7%AE%A1%E7%90%86%E8%80%85%E5%90%91%E3%81%91%E3%81%AE%E5%85%B1%E6%9C%89%E4%BA%8B%E9%A0%85%E3%81%BE%E3%81%A8%E3%82%81)
 
 何か問題があれば三丸まで。
+
+## インフラ管理者向け
+
+- [管理者向けの共有事項まとめ](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E7%A4%BE%E5%86%85%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E7%AE%A1%E7%90%86%E8%80%85%E5%90%91%E3%81%91%E3%81%AE%E5%85%B1%E6%9C%89%E4%BA%8B%E9%A0%85%E3%81%BE%E3%81%A8%E3%82%81)
+- [共有資料](https://drive.google.com/drive/folders/1H7nxypBY7J3YkXC8AvBX17FjYoK90WLB?usp=sharing)
 
 # 検証系
 - [UE4検証](https://github.com/tricore-t-yui/tricore-wiki/wiki/UE4%E6%A4%9C%E8%A8%BC)  
