@@ -21,7 +21,7 @@
          - [App Store](https://apps.apple.com/jp/app/google-authenticator/id388497605)
          - [Google Play Store](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=ja)
       2. 「ワンタイムパスワード認証システムの登録」の欄の「Register authenticator」を選択
-         <img width="1112" height="735" alt="2段階認証" src="https://github.com/user-attachments/assets/a5cbbd99-c3ef-4774-a291-8090588104d0" />
+         <img width="800" alt="2段階認証" src="https://github.com/user-attachments/assets/a5cbbd99-c3ef-4774-a291-8090588104d0" />
       3. 表示されたQRコードを携帯のカメラアプリでアクセス
       4. アプリが開いて「トークンを追加しますか？」と出るので「はい」を選択
       5. GitLab側に戻り、以下の情報を入力して、「2要素認証アプリで登録」を選択
@@ -30,7 +30,7 @@
       6. 2段階認証のリカバリーコードとして、ランダムな文字列がいくつか表示されるので控えておく
          - 「コードをダウンロード」でgitlab-recovery-codes.txtをPCのどこかに保存しておけばOK
          - **何らかの理由により、ワンタイムパスワードを取得できなくなったときに復旧するための文字列なので、絶対になくさないこと！**
-         <img width="567" height="480" alt="gitlabリカバリ" src="https://github.com/user-attachments/assets/dc638b91-b601-4a37-acde-adadb035c57f" />
+         <img width="567" alt="gitlabリカバリ" src="https://github.com/user-attachments/assets/dc638b91-b601-4a37-acde-adadb035c57f" />
       7. 「続行」を選択
 5. 以降サインイン時にはワンタイムパスワードを求められるので、アプリの6桁の数字を入力する
 
