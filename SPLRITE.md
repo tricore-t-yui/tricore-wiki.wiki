@@ -23,4 +23,4 @@
 * [頂点をマージ関連](https://koshishirai.com/blender-merge-vertex/)
 
 ## プログラマー関連ページ
-*[]()
+*[](https://github.com/tricore-t-yui/tricore-wiki/wiki/Switch2%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%82%B9%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%A1%E3%83%A2%E3%83%AA%E3%81%AE%E3%82%B5%E3%82%A4%E3%82%BA%E3%81%AE%E7%A2%BA%E8%AA%8D%E6%96%B9%E6%B3%95)
