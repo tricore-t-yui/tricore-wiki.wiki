@@ -21,3 +21,6 @@
 * [視点の中心位置](https://bluebirdofoz.hatenablog.com/entry/2021/07/02/232459#:~:text=%5BShift%20%2B%20C%5D%E3%81%BE%E3%81%9F%E3%81%AF%5B,%E3%81%A6%E3%81%8A%E3%81%8F%E3%81%A8%E3%80%81%E4%BE%BF%E5%88%A9%E3%81%A7%E3%81%99%E3%80%82)
 * [スナップ関連](https://shion-no-yahiro.com/snap/)
 * [頂点をマージ関連](https://koshishirai.com/blender-merge-vertex/)
+
+## プログラマー関連ページ
+*[]()
