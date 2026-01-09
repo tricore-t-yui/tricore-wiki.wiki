@@ -4,7 +4,13 @@ nmetaファイルの中にグラフィックスファームウェアメモリの
 そのため、プレイしている中でこの値を超えないようにゲーム内で最大の負荷をかけた状態での使用メモリサイズから少し余裕を持たせた値を
 設定する必要があります。
 
-## 最大使用量の調べ方
+## 設定する値を調べる前に
+[Ounce でグラフィックス機能を利用する際の注意事項](https://developer.nintendo.com/o/online-docs/p67qwg2b/sdk/sdk-document/Pages/Page_1680299092.ja.html)
+
+NENO:r.yamaguchi
+記載途中です
+
+## 最大使用量の調べる手順
 ### 1. .cppファイルを新規作成し、下記のコードを入力し保存後UnityprojectのAssetより下の階層に追加します。
 
 ```cpp
