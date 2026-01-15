@@ -13,6 +13,7 @@ nmetaファイルの中にグラフィックスファームウェアメモリの
 
 ### ネイティブプラグインについて
 [Ounceネイティブプラグイン参考URL](https://developer.nintendo.com/o/online-docs/p67qwg2b/unity/unity-development-manual/Pages/Page_2289003250.ja.html)
+
 上記のURLで記載の通り、ライブラリー形式で作成する手順とソース形式で作成する手順の2パターンがありますが、ライブラリー形式で作成するにはVisualstudioの有料版が必要になるため、ソース形式での手順を記載しています。
 
 
