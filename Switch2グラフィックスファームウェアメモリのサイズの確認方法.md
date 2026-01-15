@@ -7,8 +7,14 @@ nmetaファイルの中にグラフィックスファームウェアメモリの
 ## 設定する値を調べる前に
 [Ounce でグラフィックス機能を利用する際の注意事項](https://developer.nintendo.com/o/online-docs/p67qwg2b/sdk/sdk-document/Pages/Page_1680299092.ja.html)
 
-NENO:r.yamaguchi
-記載途中です
+上記リンクのグラフィックスファームウェアが使用するメモリの項目で記載の`nn::os::GetRemoteMemoryUsage`を使用することでアプリケーション起動時から現在までのリモートメモリの最大消費量を取得することが出来ます。
+
+ただ、GetRemoteMemoryUsageを使用するためのosライブラリがUnity用のNintendoSDKプラグインで対応しておらず([参考URL(NintendoSDKプラグインとは)](https://developer.nintendo.com/o/online-docs/p67qwg2b/unity/unity-development-manual/Pages/Page_2276306598.ja.html))自分たちで、NintendoSDKから呼び出せるようにネイティブプラグインを作成する必要があります。
+
+### ネイティブプラグインについて
+[Ounceネイティブプラグイン参考URL](https://developer.nintendo.com/o/online-docs/p67qwg2b/unity/unity-development-manual/Pages/Page_2289003250.ja.html)
+上記のURLで記載の通り、ライブラリー形式で作成する手順とソース形式で作成する手順の2パターンがありますが、ライブラリー形式で作成するにはVisualstudioの有料版が必要になるため、ソース形式での手順を記載しています。
+
 
 ## 最大使用量の調べる手順
 ### 1. .cppファイルを新規作成し、下記のコードを入力し保存後UnityprojectのAssetより下の階層に追加します。
