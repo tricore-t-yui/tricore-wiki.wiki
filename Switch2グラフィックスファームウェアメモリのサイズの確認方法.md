@@ -9,7 +9,7 @@ nmetaファイルの中にグラフィックスファームウェアメモリの
 
 上記リンクのグラフィックスファームウェアが使用するメモリの項目で記載の`nn::os::GetRemoteMemoryUsage`を使用することでアプリケーション起動時から現在までのリモートメモリの最大消費量を取得することが出来ます。
 
-ただ、GetRemoteMemoryUsageを含む一部の機能がUnity用のNintendoSDKプラグインからの呼び出しに対応していないので、Unityからネイティブプラグインのそれらの機能を呼び出せるように別途対応が必要となります。
+ただ、GetRemoteMemoryUsageを含む一部の機能がUnity用のNintendoSDKプラグインからの呼び出しに対応していないので、Unityからネイティブプラグインのそれらの機能を呼び出せるように別途対応が必要となります。  
 ([参考URL(NintendoSDKプラグインとは)](https://developer.nintendo.com/o/online-docs/p67qwg2b/unity/unity-development-manual/Pages/Page_2276306598.ja.html))
 
 ### ネイティブプラグインについて
