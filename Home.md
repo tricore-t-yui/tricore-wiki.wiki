@@ -79,8 +79,6 @@
 何か問題があれば三丸まで。
 
 ## インフラ管理者向け
-
-- [管理者向けの共有事項まとめ](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E7%A4%BE%E5%86%85%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E7%AE%A1%E7%90%86%E8%80%85%E5%90%91%E3%81%91%E3%81%AE%E5%85%B1%E6%9C%89%E4%BA%8B%E9%A0%85%E3%81%BE%E3%81%A8%E3%82%81)
 - [共有資料](https://drive.google.com/drive/folders/1H7nxypBY7J3YkXC8AvBX17FjYoK90WLB?usp=sharing)
 
 # 検証系
