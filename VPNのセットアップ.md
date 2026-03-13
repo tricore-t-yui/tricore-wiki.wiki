@@ -27,3 +27,7 @@ VPN = 自宅などから遠く離れたネットワーク（社内）と通信�
       - パスワード：[ここ](https://docs.google.com/spreadsheets/d/1MvagCzarcjsTf_QDVehZxGjmjPgNTbfEheEZCyG3zwg/edit?usp=sharing)の「ルーターVPN」の「パスワード」
 4. 追加したVPN設定の「接続」を選択
 5. 以降は「タスクバー」→「ネットワークアイコン」→「VPN」からも接続/切断できる。
+
+## Mac
+
+TODO: あとで書く
