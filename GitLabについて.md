@@ -17,7 +17,7 @@
        - 同じ文字列が「ユーザー名」や「メールアドレス」に含まれていないこと
 3. 最初のページに戻るので、決めたパスワードを使用してサインイン
 
-# GitLabのリポジトリを自身のPCにクローンする
+# GitLabのアカウントをSourceTreeと紐づける
 ## GitLabのアクセストークンを取得する
 1. [ここ](http://192.168.12.120:8081/-/user_settings/personal_access_tokens?page=1&state=active&sort=expires_asc)にアクセスする
 2. 「新しいトークンを追加」を選択
@@ -26,7 +26,7 @@
    2. 有効期限：[x]を押して無期限に設定
    3. スコープを選択：apiとwrite_repositoryを選択
 4. 「自分のトークン」の箇所に作成したトークンが表示されるので控える
-## GitLabのアカウントをSourceTreeと紐づける
+## SourceTreeにGitLabアカウントを追加する
 1. SourceTreeの画面上のメニューから「ツール」→「オプション」→「認証」→「追加」を選択
 2. 以下それぞれを入力し、「OK」を選択
    1. ホスティングサービス：GitLab EE
