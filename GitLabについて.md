@@ -49,7 +49,7 @@
    1. 元のパス/URL：上記１で控えたURLを入力
    2. リポジトリの保存先のフォルダパス
 
-**「CredentialHelperSelector」のポップアップが表示された場合**
+**「CredentialHelperSelector」のポップアップが表示された場合（何も出なかったら無視でOK）**
 - 「manager」と「Always use this...」をオンにして「Select」を選択
 - もしユーザー名とパスワードの入力を求められたら、それぞれ入力して「Login」を選択
    - 「パスワード」には、先ほど控えたトークンを入力する
