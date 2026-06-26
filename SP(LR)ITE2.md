@@ -7,7 +7,7 @@
    - `TemplateHx`: `Assets/MyGameAssets/GraphicPrefabAndResources/PostProcess/StageXX/StageXXChild01Hx`
    - `TemplateBeautify`: `Assets/MyGameAssets/GraphicPrefabAndResources/PostProcess/StageXX/StageXXChild01Beautify`
    
-**※`StageXX`のXXはステージ数**
+**※`StageXX`のXXはステージ番号**
 
 3. 複製したシーンをUnityに設定
    1. 「左上のメニューの`File/Build Profiles`」→「左メニューの`Scene List`」の順に移動
