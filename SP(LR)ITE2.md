@@ -17,3 +17,13 @@
    2. `Scene Root`→`First Sub Scene Name`に`StageXXChild01`を設定（複製したシーン名）
 5. シーンの`StageXXChild01`を開き、`SubSceneRoot_TemplateChild`のインスペクタを以下のように設定
    1. `Sub Scene Root`→`Parent Scene Name`に`StageXXRoot`を設定（複製したシーン名）
+
+# チャプターとExcelのシナリオデータを紐づけたい
+**※Excelのシートを増やした場合は、そのシートがどのチャプターに対応するかをUnity上で設定する必要がある**
+
+1. Unity上で以下のアセットを選択する
+   - `Assets/MyGameAssets/ScriptableObject/ScenarioData/ScenarioData`
+2. 上記１で開いたインスペクタにて以下の設定を行う
+   1. `▼シナリオ定義リスト`横の`+ボタンを押して項目を増やす
+   2. 項目に事前に増やしたシートの名前と対応するチャプターをそれぞれ指定する
+3. あとは「エクセルからシナリオデータを読み込む」を押すとシナリオデータが読み込まれる
