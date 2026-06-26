@@ -5,6 +5,7 @@
 # プロジェクト別ページ
 - [夕鬼](https://github.com/tricore-t-yui/tricore-wiki/wiki/%E5%A4%95%E9%AC%BCWiki)
 - [SP(L/R)ITE](https://github.com/tricore-t-yui/tricore-wiki/wiki/SPLRITE)
+- [SP(L/R)ITE2](https://github.com/tricore-t-yui/tricore-wiki/wiki/SPLRITE)
 - [Somebody's Sumday](https://github.com/tricore-t-yui/tricore-wiki/wiki/Somebody's-Someday)
 
 # 共通開発ルール
