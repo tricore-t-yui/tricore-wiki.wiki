@@ -31,7 +31,7 @@ Botもこの構造を理解しているように振る舞う必要がある。
 
 ### 2.1 採用する実装方式
 
-明日中の実装を優先し、StateTreeに処理を細かく分割するのではなく、  
+実装を優先し、StateTreeに処理を細かく分割するのではなく、  
 **BotControllerのフェーズイベント駆動**で実装する。
 
 すでにBotControllerにフェーズごとのイベントが準備されている前提で、  
@@ -67,8 +67,6 @@ Root
     ├ RevealCall     → BotController.OnRevealCall()
     └ Turn_End       → BotController.OnTurnEnd()
 ```
-
-明日実装の範囲では、BotController直書きでよい。
 
 ---
 
@@ -292,8 +290,6 @@ TauntLockRemaining > 0 → FreezePunish対象外
 
 ### 8.3 処理方針
 
-FreezePunish処理は実装済みとのことなので、既存実装を正とする。
-
 推奨処理例:
 
 ```text
@@ -501,7 +497,7 @@ AllUpBias 低い:
 | DeceptionRate | 嘘のFingerIntentを行う確率 |
 | RevengeRate | 自分を狙った相手に仕返しする確率 |
 
-明日実装では増やしすぎないこと。  
+直近実装では増やしすぎないこと。  
 以下で代用可能。
 
 ```text
@@ -979,9 +975,7 @@ DeclaredCallNumber = Clamp(Base + Noise, 0, MaxTotalFlags)
 
 ---
 
-## 22. 優先度A: 明日実装
-
-以下は明日実装対象。
+## 22. 優先度A: 
 
 | 機能 | 内容 | 理由 |
 |---|---|---|
@@ -1158,7 +1152,7 @@ Botは完璧な最適化をする必要はない。
 
 ## 26. 最終実装優先順位
 
-明日実装するなら、以下の順に進める。
+以下の順に進める。
 
 ```text
 1. Life / RaisedFingerCount / FrozenFingerCount の整合性
@@ -1210,5 +1204,5 @@ Freeze使用を控える
 この2つが入っていれば、Botは最低限、  
 本ゲームのルールを理解しているように見える。
 
-明日実装では、完璧なAIではなく、  
+完璧なAIではなく、  
 **破綻せず、ゲームを前に進め、性格差が見えるBot**を目指す。
