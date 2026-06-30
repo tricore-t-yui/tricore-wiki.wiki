@@ -20,6 +20,7 @@
 
 # チャプターとExcelのシナリオデータを紐づけたい
 **※Excelのシートを増やした場合は、そのシートがどのチャプターに対応するかをUnity上で設定する必要がある**
+**※Excelの場所は`doc/00_plan/00_scenario/Scenario.xlsx`**
 
 1. Unity上で以下のアセットを選択する
    - `Assets/MyGameAssets/ScriptableObject/ScenarioData/ScenarioData`
