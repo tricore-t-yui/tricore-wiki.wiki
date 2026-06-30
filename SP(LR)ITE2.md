@@ -1,3 +1,7 @@
+# シナリオ関連のファイル
+- Excel：`doc/00_plan/00_scenario/Scenario.xlsx`
+- Unity上のシナリオデータ：`Assets/MyGameAssets/ScriptableObject/ScenarioData/ScenarioData`
+
 # 新規シーンの追加方法
 1. 以下のフォルダを丸ごと複製
    - `Assets/MyGameAssets/Scenes/Debug/SceneTemplateSet`
@@ -20,7 +24,6 @@
 
 # チャプターとExcelのシナリオデータを紐づけたい
 **※Excelのシートを増やした場合は、そのシートがどのチャプターに対応するかをUnity上で設定する必要がある**
-**※Excelの場所は`doc/00_plan/00_scenario/Scenario.xlsx`**
 
 1. Unity上で以下のアセットを選択する
    - `Assets/MyGameAssets/ScriptableObject/ScenarioData/ScenarioData`
