@@ -1199,8 +1199,8 @@ and Opponent.HasFreezeCrash
 
 ## 17.1 アイテム積極性
 
-計算式：基礎値300 * item agrettionを加点
-判定方法：アイテム１所持時にランダム使用
+アイテムを使用する候補に加点
+計算式：基礎値200 * item agrettion
 
 ## ~17.2 大胆さ~
 
