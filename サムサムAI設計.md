@@ -1279,7 +1279,7 @@ and Opponent.HasFreezeCrash
 計算式：基礎値300 * item agrettionを加点
 判定方法：アイテム１所持時にランダム使用
 
-~## 17.2 大胆さ
+## ~17.2 大胆さ~
 
 ```text
 RiskTaking
@@ -1302,7 +1302,7 @@ RiskTaking
 リスクを含む自己Life減少候補：
 (RiskTaking - 0.5) × 120
 ```
-~
+
 
 ## 17.3 妨害志向
 
